@@ -1,0 +1,467 @@
+{
+  "lastUpdated": "2026-12-10",
+  "source": {"page": "https://claude.ai/artifact/KhJ5cEkWfFUjBsjUToV8Q1", "version": "1796896745-3be4"},
+  "usdToSar": 3.75,
+  "intro": "Tap a series to see every entry, ranked from most to least expensive. Approximate prices in SAR for complete copies (disc, case and manual) in good condition or better.",
+  "footer": ["Source: completed eBay sales listed on PriceCharting, December 2026. Each price is the average of sales of complete copies (disc, case and manual) in good condition or better. Disc-only, no-manual, damaged, bundle, Platinum / Greatest Hits and sealed sales are left out. PAL prices count UK copies only (no Italian, German, French, Spanish or Australian copies). Only listings whose title says the copy is complete (CIB, complete, with manual) are counted; listings that do not say so are left out. Converted at 1 USD = 3.75 SAR, rounded to the nearest 5 SAR.", "\"Old price\" means there were too few clean complete sales this month, so the previous figure is kept.", "Gulf market prices can differ. Use this guide for the ranking and rough value of each entry."],
+  "series": [
+    {"id": "dbz", "name": "Dragon Ball", "games": [
+      {"name": "Dragon Ball Z: Budokai", "year": 2002, "ntscCib": 17.67, "palCib": 12.90, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai", "pal": "Dragon Ball Z Budokai"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai 2", "year": 2003, "ntscCib": 21.19, "palCib": 11.27, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai 2", "pal": "Dragon Ball Z Budokai 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai 3", "year": 2004, "ntscCib": 42.91, "palCib": 15.57, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai 3", "pal": "Dragon Ball Z Budokai 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Sagas", "year": 2005, "ntscCib": 20.18, "palCib": null, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Sagas", "pal": "Dragon Ball Z Sagas"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai Tenkaichi", "year": 2005, "ntscCib": 24.63, "palCib": 15.55, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai Tenkaichi", "pal": "Dragon Ball Z Budokai Tenkaichi"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Super Dragon Ball Z", "year": 2006, "ntscCib": 27.44, "palCib": 16.94, "special": false, "note": "", "pcTitle": {"ntsc": "Super Dragon Ball Z", "pal": "Super Dragon Ball Z"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai Tenkaichi 2", "year": 2006, "ntscCib": 44.99, "palCib": 16.49, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai Tenkaichi 2", "pal": "Dragon Ball Z Budokai Tenkaichi 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai Tenkaichi 3", "year": 2007, "ntscCib": 134.92, "palCib": 60.98, "special": false, "note": "Most expensive and most wanted in the series. The PAL Collector's Edition is worth far more.", "pcTitle": {"ntsc": "Dragon Ball Z Budokai Tenkaichi 3", "pal": "Dragon Ball Z Budokai Tenkaichi 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Infinite World", "year": 2008, "ntscCib": 84.31, "palCib": 52.7, "special": false, "note": "Last DBZ game on PS2, low print run.", "pcTitle": {"ntsc": "Dragon Ball Z Infinite World", "pal": "Dragon Ball Z Infinite World"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai 3 Limited Edition", "year": 2004, "ntscCib": 264.28, "palCib": null, "special": true, "note": "Value is in the steelbook and extras. The disc alone is ordinary.", "pcTitle": {"ntsc": "Dragon Ball Z Budokai 3 [Limited Edition]", "pal": "Dragon Ball Z Budokai 3 [Limited Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z: Budokai 3 Collector's Edition", "year": 2004, "ntscCib": null, "palCib": 97.23, "special": true, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai 3 [Collector's Edition]", "pal": "Dragon Ball Z Budokai 3 [Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dragon Ball Z Trilogy", "year": 2008, "ntscCib": 162.06, "palCib": null, "special": true, "note": "Bundle of Budokai 1, 2 and 3.", "pcTitle": {"ntsc": "Dragon Ball Z Trilogy", "pal": "Dragon Ball Z Trilogy"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "tekken", "name": "Tekken", "games": [
+      {"name": "Tekken Tag Tournament", "year": 2000, "ntscCib": 13.68, "palCib": 12.55, "special": false, "note": "", "pcTitle": {"ntsc": "Tekken Tag Tournament", "pal": "Tekken Tag Tournament"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tekken 4", "year": 2002, "ntscCib": 15.13, "palCib": 15.31, "special": false, "note": "", "pcTitle": {"ntsc": "Tekken 4", "pal": "Tekken 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tekken 5", "year": 2005, "ntscCib": 25.35, "palCib": 19.36, "special": false, "note": "Most wanted entry. Includes arcade Tekken 1, 2 and 3 as a bonus.", "pcTitle": {"ntsc": "Tekken 5", "pal": "Tekken 5"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tekken 5 Ultimate Collector's Edition", "year": 2005, "ntscCib": 128.53, "palCib": null, "special": true, "note": "US release with stand and extras.", "pcTitle": {"ntsc": "Tekken 5 [Ultimate Collector's Edition]", "pal": "Tekken 5 [Ultimate Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tekken 4 Special Edition", "year": 2002, "ntscCib": null, "palCib": 751.31, "special": true, "note": "Rare PAL edition.", "pcTitle": {"ntsc": "Tekken 4 [Special Edition]", "pal": "Tekken 4 [Special Edition]"}, "stale": {"ntsc": false, "pal": true}}
+    ]},
+    {"id": "dmc", "name": "Devil May Cry", "games": [
+      {"name": "Devil May Cry", "year": 2001, "ntscCib": 13.0, "palCib": 15.28, "special": false, "note": "", "pcTitle": {"ntsc": "Devil May Cry", "pal": "Devil May Cry"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Devil May Cry 2", "year": 2003, "ntscCib": 16.82, "palCib": 15.40, "special": false, "note": "", "pcTitle": {"ntsc": "Devil May Cry 2", "pal": "Devil May Cry 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Devil May Cry 3", "year": 2005, "ntscCib": 21.53, "palCib": 15.02, "special": false, "note": "", "pcTitle": {"ntsc": "Devil May Cry 3", "pal": "Devil May Cry 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Devil May Cry 3: Special Edition", "year": 2006, "ntscCib": 14.41, "palCib": 16.12, "special": false, "note": "Best version of DMC3.", "pcTitle": {"ntsc": "Devil May Cry 3 [Special Edition]", "pal": "Devil May Cry 3 [Special Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Devil May Cry 5th Anniversary Collection", "year": 2006, "ntscCib": 92.35, "palCib": null, "special": true, "note": "US set with all three games.", "pcTitle": {"ntsc": "Devil May Cry [5th Anniversary Collection]", "pal": "Devil May Cry [5th Anniversary Collection]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "hp", "name": "Harry Potter", "games": [
+      {"name": "Harry Potter and the Chamber of Secrets", "year": 2002, "ntscCib": 14.26, "palCib": 7.94, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter Chamber of Secrets", "pal": "Harry Potter Chamber of Secrets"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter and the Philosopher's Stone", "year": 2003, "ntscCib": 65.95, "palCib": 76.78, "special": false, "note": "Called Sorcerer's Stone in the US. Late release with a small print run, so it's the priciest.", "pcTitle": {"ntsc": "Harry Potter Sorcerers Stone", "pal": "Harry Potter and the Philosopher's Stone"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter: Quidditch World Cup", "year": 2003, "ntscCib": 9.51, "palCib": 6.52, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter Quidditch World Cup", "pal": "Harry Potter Quidditch World Cup"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter and the Prisoner of Azkaban", "year": 2004, "ntscCib": 14.25, "palCib": 9.94, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter Prisoner of Azkaban", "pal": "Harry Potter Prisoner of Azkaban"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter and the Goblet of Fire", "year": 2005, "ntscCib": 7.36, "palCib": 6.60, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter and the Goblet of Fire", "pal": "Harry Potter and the Goblet of Fire"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter and the Order of the Phoenix", "year": 2007, "ntscCib": 11.12, "palCib": 8.75, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter and the Order of the Phoenix", "pal": "Harry Potter and the Order of the Phoenix"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Harry Potter and the Half-Blood Prince", "year": 2009, "ntscCib": 14.95, "palCib": 21.90, "special": false, "note": "", "pcTitle": {"ntsc": "Harry Potter and the Half-Blood Prince", "pal": "Harry Potter and the Half-Blood Prince"}, "stale": {"ntsc": true, "pal": true}},
+      {"name": "Harry Potter Collection", "year": 2009, "ntscCib": 49.82, "palCib": 92.54, "special": true, "note": "Multi-game collection.", "pcTitle": {"ntsc": "Harry Potter Collection", "pal": "Harry Potter Collection"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sponge", "name": "SpongeBob", "games": [
+      {"name": "SpongeBob: Revenge of the Flying Dutchman", "year": 2002, "ntscCib": 16.35, "palCib": 7.16, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob SquarePants Revenge of the Flying Dutchman", "pal": "SpongeBob SquarePants Revenge of the Flying Dutchman"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob: Battle for Bikini Bottom", "year": 2003, "ntscCib": 14.20, "palCib": 10.53, "special": false, "note": "Best-known entry, steady demand.", "pcTitle": {"ntsc": "SpongeBob SquarePants Battle for Bikini Bottom", "pal": "SpongeBob SquarePants Battle for Bikini Bottom"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The SpongeBob SquarePants Movie", "year": 2004, "ntscCib": 16.02, "palCib": 12.27, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob SquarePants The Movie", "pal": "SpongeBob SquarePants The Movie"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob: Lights, Camera, Pants!", "year": 2005, "ntscCib": 14.46, "palCib": 6.01, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob SquarePants Lights Camera Pants", "pal": "SpongeBob SquarePants Lights Camera Pants"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob and Friends: Unite!", "year": 2005, "ntscCib": null, "palCib": 6.55, "special": false, "note": "US title: Nicktoons Unite.", "pcTitle": {"ntsc": "Spongebob Squarepants and Friends: Unite", "pal": "Spongebob Squarepants and Friends: Unite"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob: Creature from the Krusty Krab", "year": 2006, "ntscCib": 13.83, "palCib": 8.13, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob SquarePants Creature from Krusty Krab", "pal": "SpongeBob SquarePants Creature from Krusty Krab"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob and Friends: Battle for Volcano Island", "year": 2006, "ntscCib": null, "palCib": 8.39, "special": false, "note": "US title: Nicktoons: Battle for Volcano Island.", "pcTitle": {"ntsc": "Spongebob and Friends: Battle for Volcano Island", "pal": "Spongebob and Friends: Battle for Volcano Island"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob's Atlantis SquarePantis", "year": 2007, "ntscCib": 12.75, "palCib": 11.47, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob's Atlantis SquarePantis", "pal": "SpongeBob's Atlantis SquarePantis"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob and Friends: Attack of the Toybots", "year": 2007, "ntscCib": null, "palCib": 38.00, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob And Friends: Attack Of The Toybots", "pal": "SpongeBob And Friends: Attack Of The Toybots"}, "stale": {"ntsc": false, "pal": true}},
+      {"name": "SpongeBob: Globs of Doom", "year": 2008, "ntscCib": 19.45, "palCib": 16.60, "special": false, "note": "", "pcTitle": {"ntsc": "SpongeBob SquarePants Featuring Nicktoons Globs of Doom", "pal": "SpongeBob SquarePants Featuring Nicktoons Globs of Doom"}, "stale": {"ntsc": false, "pal": true}},
+      {"name": "SpongeBob: Movin' with Friends", "year": 2009, "ntscCib": null, "palCib": 4.51, "special": false, "note": "", "pcTitle": {"ntsc": "Spongebob Squarepants Movin' with Friends", "pal": "Spongebob Squarepants Movin' with Friends"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SpongeBob: Happy Squared Double Pack", "year": 2007, "ntscCib": 44.93, "palCib": null, "special": true, "note": "Two-game bundle.", "pcTitle": {"ntsc": "Spongebob SquarePants: Happy Squared Double Pack", "pal": "Spongebob SquarePants: Happy Squared Double Pack"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "scooby", "name": "Scooby-Doo", "games": [
+      {"name": "Scooby-Doo! Night of 100 Frights", "year": 2002, "ntscCib": 28.77, "palCib": 14.29, "special": false, "note": "", "pcTitle": {"ntsc": "Scooby Doo Night of 100 Frights", "pal": "Scooby Doo Night of 100 Frights"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Scooby-Doo! Mystery Mayhem", "year": 2004, "ntscCib": 35.10, "palCib": 7.24, "special": false, "note": "US copy is worth much more than PAL.", "pcTitle": {"ntsc": "Scooby Doo Mystery Mayhem", "pal": "Scooby Doo Mystery Mayhem"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Scooby-Doo! Unmasked", "year": 2005, "ntscCib": 25.57, "palCib": 12.61, "special": false, "note": "", "pcTitle": {"ntsc": "Scooby Doo Unmasked", "pal": "Scooby Doo Unmasked"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Scooby-Doo! First Frights", "year": 2009, "ntscCib": 14.18, "palCib": 25.58, "special": false, "note": "", "pcTitle": {"ntsc": "Scooby-Doo First Frights", "pal": "Scooby Doo First Frights"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Scooby-Doo! and the Spooky Swamp", "year": 2010, "ntscCib": 17.60, "palCib": 53.79, "special": false, "note": "PAL copy is scarce and the priciest PAL entry.", "pcTitle": {"ntsc": "Scooby Doo and the Spooky Swamp", "pal": "Scooby-Doo and The Spooky Swamp"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "fifa", "name": "FIFA", "games": [
+      {"name": "FIFA 2001", "year": 2000, "ntscCib": 10.61, "palCib": 4.94, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2001", "pal": "FIFA 2001"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 2002", "year": 2001, "ntscCib": 9.75, "palCib": 4.06, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2002", "pal": "FIFA Football 2002"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "2002 FIFA World Cup", "year": 2002, "ntscCib": 13.11, "palCib": 8.69, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2002 World Cup", "pal": "2002 FIFA World Cup"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 2003", "year": 2002, "ntscCib": 9.31, "palCib": 5.59, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2003", "pal": "FIFA Football 2003"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 2004", "year": 2003, "ntscCib": 9.32, "palCib": 3.94, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2004", "pal": "FIFA Football 2004"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 2005", "year": 2004, "ntscCib": 10.64, "palCib": 5.47, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 2005", "pal": "FIFA Football 2005"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 06", "year": 2005, "ntscCib": 10.39, "palCib": 4.24, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 06", "pal": "FIFA 06"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA Street", "year": 2005, "ntscCib": 32.26, "palCib": 5.77, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA Street", "pal": "FIFA Street"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "2006 FIFA World Cup Germany", "year": 2006, "ntscCib": 11.82, "palCib": 8.46, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA World Cup: Germany 2006", "pal": "FIFA World Cup: Germany 2006"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA Street 2", "year": 2006, "ntscCib": 38.61, "palCib": 7.56, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA Street 2", "pal": "FIFA Street 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 07", "year": 2006, "ntscCib": 10.37, "palCib": 4.32, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 07", "pal": "FIFA 07"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 08", "year": 2007, "ntscCib": 8.18, "palCib": 3.93, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA 08", "pal": "FIFA 08"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 09", "year": 2008, "ntscCib": 9.67, "palCib": 2.36, "special": false, "note": "One of the cheapest FIFAs, very common.", "pcTitle": {"ntsc": "FIFA Soccer 09", "pal": "FIFA 09"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 10", "year": 2009, "ntscCib": 9.83, "palCib": 7.53, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA Soccer 10", "pal": "FIFA 10"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 11", "year": 2010, "ntscCib": 15.17, "palCib": 8.25, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA Soccer 11", "pal": "FIFA 11"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 12", "year": 2011, "ntscCib": 28.65, "palCib": 11.35, "special": false, "note": "", "pcTitle": {"ntsc": "FIFA Soccer 12", "pal": "FIFA 12"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 13", "year": 2012, "ntscCib": 100.04, "palCib": 21.57, "special": false, "note": "Late PS2 release, the US copy is pricey.", "pcTitle": {"ntsc": "FIFA Soccer 13", "pal": "FIFA 13"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "FIFA 14", "year": 2013, "ntscCib": 152.43, "palCib": 50.17, "special": false, "note": "Last FIFA on PS2 and the most expensive. PAL copy is called Legacy Edition.", "pcTitle": {"ntsc": "FIFA 14", "pal": "FIFA 14 [Legacy Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "nfs", "name": "Need for Speed", "games": [
+      {"name": "Need for Speed: Hot Pursuit 2", "year": 2002, "ntscCib": 14.23, "palCib": 27.04, "special": false, "note": "PAL copy costs more than the US one.", "pcTitle": {"ntsc": "Need for Speed Hot Pursuit 2", "pal": "Need for Speed Hot Pursuit 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Underground", "year": 2003, "ntscCib": 17.88, "palCib": 13.16, "special": false, "note": "", "pcTitle": {"ntsc": "Need for Speed Underground", "pal": "Need for Speed Underground"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Underground 2", "year": 2004, "ntscCib": 33.92, "palCib": 26.56, "special": false, "note": "Fan favourite, strong demand.", "pcTitle": {"ntsc": "Need for Speed Underground 2", "pal": "Need for Speed Underground 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Most Wanted", "year": 2005, "ntscCib": 35.69, "palCib": 17.39, "special": false, "note": "Most wanted entry on PS2.", "pcTitle": {"ntsc": "Need for Speed Most Wanted", "pal": "Need for Speed Most Wanted"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Carbon", "year": 2006, "ntscCib": 14.73, "palCib": 8.18, "special": false, "note": "", "pcTitle": {"ntsc": "Need for Speed Carbon", "pal": "Need for Speed Carbon"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: ProStreet", "year": 2007, "ntscCib": 13.93, "palCib": 5.52, "special": false, "note": "", "pcTitle": {"ntsc": "Need for Speed Prostreet", "pal": "Need for Speed Prostreet"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Undercover", "year": 2008, "ntscCib": 9.1, "palCib": 6.68, "special": false, "note": "", "pcTitle": {"ntsc": "Need for Speed Undercover", "pal": "Need for Speed Undercover"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Most Wanted Black Edition", "year": 2005, "ntscCib": 103.54, "palCib": 54.46, "special": true, "note": "Special edition with extra cars and races. Check the black cover.", "pcTitle": {"ntsc": "Need for Speed Most Wanted [Black]", "pal": "Need for Speed Most Wanted [Black]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Carbon Collector's Edition", "year": 2006, "ntscCib": 35.65, "palCib": 25.86, "special": true, "note": "", "pcTitle": {"ntsc": "Need for Speed Carbon [Collector's Edition]", "pal": "Need for Speed Carbon [Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Collector's Series", "year": 2006, "ntscCib": 108.69, "palCib": null, "special": true, "note": "US box set.", "pcTitle": {"ntsc": "Need for Speed: Collector's Series", "pal": "Need for Speed: Collector's Series"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Need for Speed: Collection 2008", "year": 2008, "ntscCib": null, "palCib": 61.39, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "Need For Speed: Collection 2008", "pal": "Need For Speed: Collection 2008"}, "stale": {"ntsc": false, "pal": true}}
+    ]},
+    {"id": "tr", "name": "Tomb Raider", "games": [
+      {"name": "Tomb Raider: The Angel of Darkness", "year": 2003, "ntscCib": 12.40, "palCib": 12.69, "special": false, "note": "", "pcTitle": {"ntsc": "Tomb Raider Angel of Darkness", "pal": "Tomb Raider Angel of Darkness"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tomb Raider: Legend", "year": 2006, "ntscCib": 11.50, "palCib": 6.22, "special": false, "note": "", "pcTitle": {"ntsc": "Tomb Raider Legend", "pal": "Tomb Raider Legend"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tomb Raider: Anniversary", "year": 2007, "ntscCib": 14.11, "palCib": 6.22, "special": false, "note": "", "pcTitle": {"ntsc": "Tomb Raider Anniversary", "pal": "Tomb Raider Anniversary"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tomb Raider: Underworld", "year": 2009, "ntscCib": 17.07, "palCib": 10.81, "special": false, "note": "Last Tomb Raider on PS2.", "pcTitle": {"ntsc": "Tomb Raider Underworld", "pal": "Tomb Raider Underworld"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tomb Raider: Anniversary Collector's Edition", "year": 2007, "ntscCib": null, "palCib": 17.17, "special": true, "note": "", "pcTitle": {"ntsc": "Tomb Raider Anniversary [Collector's Edition]", "pal": "Tomb Raider Anniversary [Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "gta", "name": "Grand Theft Auto", "games": [
+      {"name": "Grand Theft Auto III", "year": 2001, "ntscCib": 16.05, "palCib": 13.51, "special": false, "note": "", "pcTitle": {"ntsc": "Grand Theft Auto III", "pal": "Grand Theft Auto III"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto: Vice City", "year": 2002, "ntscCib": 15.62, "palCib": 17.64, "special": false, "note": "", "pcTitle": {"ntsc": "Grand Theft Auto Vice City", "pal": "Grand Theft Auto Vice City"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto: San Andreas", "year": 2004, "ntscCib": 21.38, "palCib": 16.91, "special": false, "note": "Most popular GTA, very common.", "pcTitle": {"ntsc": "Grand Theft Auto San Andreas", "pal": "Grand Theft Auto San Andreas"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto: Liberty City Stories", "year": 2006, "ntscCib": 34.20, "palCib": 21.83, "special": false, "note": "", "pcTitle": {"ntsc": "Grand Theft Auto Liberty City Stories", "pal": "Grand Theft Auto Liberty City Stories"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto: Vice City Stories", "year": 2007, "ntscCib": 160.48, "palCib": 50.02, "special": false, "note": "Priciest GTA on PS2. Late release, small print run.", "pcTitle": {"ntsc": "Grand Theft Auto Vice City Stories", "pal": "Grand Theft Auto Vice City Stories"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto Double Pack", "year": 2003, "ntscCib": 22.43, "palCib": 37.80, "special": true, "note": "GTA III + Vice City.", "pcTitle": {"ntsc": "Grand Theft Auto Double Pack", "pal": "Grand Theft Auto Double Pack"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto Trilogy", "year": 2006, "ntscCib": 60.01, "palCib": 112.92, "special": true, "note": "III, Vice City and San Andreas.", "pcTitle": {"ntsc": "Grand Theft Auto Trilogy", "pal": "Grand Theft Auto Trilogy"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto: San Andreas Special Edition", "year": 2005, "ntscCib": 118.05, "palCib": null, "special": true, "note": "", "pcTitle": {"ntsc": "Grand Theft Auto San Andreas [Special Edition]", "pal": "Grand Theft Auto San Andreas [Special Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "GTA Stories Double Pack", "year": 2008, "ntscCib": 219.71, "palCib": null, "special": true, "note": "Liberty City Stories + Vice City Stories.", "pcTitle": {"ntsc": "Grand Theft Auto Stories Double Pack: Liberty City Stories & Vice City Stories", "pal": "Grand Theft Auto Stories Double Pack: Liberty City Stories & Vice City Stories"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Grand Theft Auto Complete Collection", "year": 2009, "ntscCib": null, "palCib": 2082.28, "special": true, "note": "Extremely rare UK box set. Very few exist.", "pcTitle": {"ntsc": "Grand Theft Auto Complete Collection", "pal": "Grand Theft Auto Complete Collection"}, "stale": {"ntsc": false, "pal": true}}
+    ]},
+    {"id": "pes", "name": "Pro Evolution Soccer", "games": [
+      {"name": "Pro Evolution Soccer", "year": 2001, "ntscCib": null, "palCib": 11.67, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer", "pal": "Pro Evolution Soccer"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2", "year": 2002, "ntscCib": null, "palCib": 5.03, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2", "pal": "Pro Evolution Soccer 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 3", "year": 2003, "ntscCib": null, "palCib": 6.02, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 3", "pal": "Pro Evolution Soccer 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 4", "year": 2004, "ntscCib": null, "palCib": 6.64, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 4", "pal": "Pro Evolution Soccer 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 5", "year": 2005, "ntscCib": null, "palCib": 4.11, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 5", "pal": "Pro Evolution Soccer 5"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 6", "year": 2006, "ntscCib": 27.31, "palCib": 8.50, "special": false, "note": "US title: Winning Eleven Pro Evolution Soccer 2007.", "pcTitle": {"ntsc": "Winning Eleven Pro Evolution Soccer 2007", "pal": "Pro Evolution Soccer 6"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2008", "year": 2007, "ntscCib": 27.08, "palCib": 2.60, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2008", "pal": "Pro Evolution Soccer 2008"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2009", "year": 2008, "ntscCib": 26.08, "palCib": 6.88, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2009", "pal": "Pro Evolution Soccer 2009"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2010", "year": 2009, "ntscCib": 36.59, "palCib": 9.53, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2010", "pal": "Pro Evolution Soccer 2010"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2011", "year": 2010, "ntscCib": 57.17, "palCib": 17.36, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2011", "pal": "Pro Evolution Soccer 2011"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2012", "year": 2011, "ntscCib": 54.6, "palCib": 18.13, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2012", "pal": "Pro Evolution Soccer 2012"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2013", "year": 2012, "ntscCib": 79.35, "palCib": 9.31, "special": false, "note": "", "pcTitle": {"ntsc": "Pro Evolution Soccer 2013", "pal": "Pro Evolution Soccer 2013"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Pro Evolution Soccer 2014", "year": 2013, "ntscCib": null, "palCib": 111.43, "special": false, "note": "Last PES on PS2 and the priciest. PAL only.", "pcTitle": {"ntsc": "Pro Evolution Soccer 2014", "pal": "Pro Evolution Soccer 2014"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "naruto", "name": "Naruto", "games": [
+      {"name": "Naruto: Ultimate Ninja", "year": 2006, "ntscCib": 8.14, "palCib": 5.94, "special": false, "note": "", "pcTitle": {"ntsc": "Naruto Ultimate Ninja", "pal": "Naruto Ultimate Ninja"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto: Uzumaki Chronicles", "year": 2006, "ntscCib": 11.12, "palCib": 7.53, "special": false, "note": "", "pcTitle": {"ntsc": "Naruto Uzumaki Chronicles", "pal": "Naruto Uzumaki Chronicles"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto: Ultimate Ninja 2", "year": 2007, "ntscCib": 13.2, "palCib": 8.31, "special": false, "note": "", "pcTitle": {"ntsc": "Naruto Ultimate Ninja 2", "pal": "Naruto Ultimate Ninja 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto: Uzumaki Chronicles 2", "year": 2007, "ntscCib": 17.85, "palCib": 9.05, "special": false, "note": "", "pcTitle": {"ntsc": "Naruto Uzumaki Chronicles 2", "pal": "Naruto Uzumaki Chronicles 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto: Ultimate Ninja 3", "year": 2008, "ntscCib": 21.32, "palCib": 18.87, "special": false, "note": "", "pcTitle": {"ntsc": "Naruto Ultimate Ninja 3", "pal": "Naruto Ultimate Ninja 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto Shippuden: Ultimate Ninja 4", "year": 2009, "ntscCib": 35.30, "palCib": 9.71, "special": false, "note": "", "pcTitle": {"ntsc": "Ultimate Ninja 4: Naruto Shippuden", "pal": "Naruto Shippuden: Ultimate Ninja 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto Shippuden: Ultimate Ninja 5", "year": 2010, "ntscCib": null, "palCib": 60.67, "special": false, "note": "PAL only. Priciest Naruto on PS2.", "pcTitle": {"ntsc": "Naruto Shippuden: Ultimate Ninja 5", "pal": "Naruto Shippuden: Ultimate Ninja 5"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Naruto Ultimate Collection", "year": 2009, "ntscCib": 71.44, "palCib": null, "special": true, "note": "US box set.", "pcTitle": {"ntsc": "Naruto Ultimate Collection", "pal": "Naruto Ultimate Collection"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "mgs", "name": "Metal Gear Solid", "games": [
+      {"name": "Metal Gear Solid 2: Sons of Liberty", "year": 2002, "ntscCib": 15.73, "palCib": 13.07, "special": false, "note": "", "pcTitle": {"ntsc": "Metal Gear Solid 2", "pal": "Metal Gear Solid 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Metal Gear Solid 2: Substance", "year": 2003, "ntscCib": 48.28, "palCib": 22.05, "special": false, "note": "", "pcTitle": {"ntsc": "Metal Gear Solid 2 Substance", "pal": "Metal Gear Solid 2 Substance"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Metal Gear Solid 3: Snake Eater", "year": 2004, "ntscCib": 17.49, "palCib": 15.36, "special": false, "note": "", "pcTitle": {"ntsc": "Metal Gear Solid 3 Snake Eater", "pal": "Metal Gear Solid 3 Snake Eater"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Metal Gear Solid 3: Subsistence", "year": 2006, "ntscCib": 42.97, "palCib": 77.16, "special": false, "note": "Priciest MGS on PS2. PAL copy is worth more.", "pcTitle": {"ntsc": "Metal Gear Solid 3 Subsistence", "pal": "Metal Gear Solid 3 Subsistence"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Metal Gear Solid Essential Collection", "year": 2008, "ntscCib": 74.26, "palCib": null, "special": true, "note": "US set with MGS 1, 2 and 3.", "pcTitle": {"ntsc": "Metal Gear Solid Essential Collection", "pal": "Metal Gear Solid Essential Collection"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Metal Gear Solid 3: Subsistence Limited Edition", "year": 2006, "ntscCib": 229.27, "palCib": null, "special": true, "note": "Value is in the box and extras.", "pcTitle": {"ntsc": "Metal Gear Solid 3 Subsistence [Limited Edition]", "pal": "Metal Gear Solid 3 Subsistence [Limited Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ff", "name": "Final Fantasy", "games": [
+      {"name": "Final Fantasy X", "year": 2001, "ntscCib": 12.65, "palCib": 12.99, "special": false, "note": "", "pcTitle": {"ntsc": "Final Fantasy X", "pal": "Final Fantasy X"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Final Fantasy X-2", "year": 2003, "ntscCib": 10.95, "palCib": 8.0, "special": false, "note": "", "pcTitle": {"ntsc": "Final Fantasy X-2", "pal": "Final Fantasy X-2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Final Fantasy XI", "year": 2004, "ntscCib": 16.79, "palCib": null, "special": false, "note": "Online only, servers are closed.", "pcTitle": {"ntsc": "Final Fantasy XI", "pal": "Final Fantasy XI"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Final Fantasy XII", "year": 2006, "ntscCib": 9.55, "palCib": 9.2, "special": false, "note": "", "pcTitle": {"ntsc": "Final Fantasy XII", "pal": "Final Fantasy XII"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dirge of Cerberus: Final Fantasy VII", "year": 2006, "ntscCib": 37.51, "palCib": 32.09, "special": false, "note": "Priciest FF on PS2.", "pcTitle": {"ntsc": "Final Fantasy VII Dirge of Cerberus", "pal": "Final Fantasy VII Dirge of Cerberus"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Final Fantasy XII Collector's Edition", "year": 2006, "ntscCib": 14.93, "palCib": null, "special": true, "note": "", "pcTitle": {"ntsc": "Final Fantasy XII [Collector's Edition]", "pal": "Final Fantasy XII [Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "kh", "name": "Kingdom Hearts", "games": [
+      {"name": "Kingdom Hearts", "year": 2002, "ntscCib": 17.46, "palCib": 24.03, "special": false, "note": "", "pcTitle": {"ntsc": "Kingdom Hearts", "pal": "Kingdom Hearts"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Kingdom Hearts II", "year": 2005, "ntscCib": 11.99, "palCib": 15.98, "special": false, "note": "", "pcTitle": {"ntsc": "Kingdom Hearts 2", "pal": "Kingdom Hearts 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Kingdom Hearts Re:Chain of Memories", "year": 2008, "ntscCib": 18.88, "palCib": null, "special": false, "note": "Never released in PAL regions.", "pcTitle": {"ntsc": "Kingdom Hearts RE Chain of Memories", "pal": "Kingdom Hearts RE Chain of Memories"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "rc", "name": "Ratchet & Clank", "games": [
+      {"name": "Ratchet & Clank", "year": 2002, "ntscCib": 29.09, "palCib": 17.49, "special": false, "note": "", "pcTitle": {"ntsc": "Ratchet & Clank", "pal": "Ratchet & Clank"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ratchet & Clank: Going Commando", "year": 2003, "ntscCib": 16.48, "palCib": 17.11, "special": false, "note": "PAL title: Ratchet & Clank 2: Locked & Loaded.", "pcTitle": {"ntsc": "Ratchet & Clank Going Commando", "pal": "Ratchet & Clank 2: Locked & Loaded"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ratchet & Clank: Up Your Arsenal", "year": 2004, "ntscCib": 17.31, "palCib": 8.87, "special": false, "note": "PAL title: Ratchet & Clank 3.", "pcTitle": {"ntsc": "Ratchet & Clank Up Your Arsenal", "pal": "Ratchet & Clank 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ratchet: Deadlocked", "year": 2005, "ntscCib": 17.20, "palCib": 13.45, "special": false, "note": "PAL title: Ratchet: Gladiator.", "pcTitle": {"ntsc": "Ratchet Deadlocked", "pal": "Ratchet: Gladiator"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ratchet & Clank: Size Matters", "year": 2008, "ntscCib": 21.34, "palCib": 34.89, "special": false, "note": "PS2 port of the PSP game.", "pcTitle": {"ntsc": "Ratchet & Clank Size Matters", "pal": "Ratchet & Clank: Size Matters"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ratchet & Clank Collection", "year": 2007, "ntscCib": null, "palCib": 151.13, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "Ratchet & Clank Collection", "pal": "Ratchet & Clank Collection"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "jak", "name": "Jak and Daxter", "games": [
+      {"name": "Jak and Daxter: The Precursor Legacy", "year": 2001, "ntscCib": 18.84, "palCib": 16.56, "special": false, "note": "", "pcTitle": {"ntsc": "Jak and Daxter The Precursor Legacy", "pal": "Jak and Daxter The Precursor Legacy"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Jak II", "year": 2003, "ntscCib": 14.67, "palCib": 7.31, "special": false, "note": "PAL title: Jak II: Renegade.", "pcTitle": {"ntsc": "Jak II", "pal": "Jak II: Renegade"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Jak 3", "year": 2004, "ntscCib": 18.04, "palCib": 10.1, "special": false, "note": "", "pcTitle": {"ntsc": "Jak 3", "pal": "Jak 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Jak X: Combat Racing", "year": 2005, "ntscCib": 12.31, "palCib": 16.24, "special": false, "note": "", "pcTitle": {"ntsc": "Jak X Combat Racing", "pal": "Jak X"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Jak and Daxter: The Lost Frontier", "year": 2009, "ntscCib": 21.80, "palCib": 30.24, "special": false, "note": "Last one on PS2. PAL copy is scarce.", "pcTitle": {"ntsc": "Jak and Daxter: The Lost Frontier", "pal": "Jak and Daxter: The Lost Frontier"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sly", "name": "Sly Cooper", "games": [
+      {"name": "Sly Cooper and the Thievius Raccoonus", "year": 2002, "ntscCib": 27.66, "palCib": 57.84, "special": false, "note": "PAL title: Sly Raccoon.", "pcTitle": {"ntsc": "Sly Cooper and the Thievius Raccoonus", "pal": "Sly Raccoon"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sly 2: Band of Thieves", "year": 2004, "ntscCib": 32.06, "palCib": 78.59, "special": false, "note": "Complete PAL copies are worth a lot more.", "pcTitle": {"ntsc": "Sly 2 Band of Thieves", "pal": "Sly 2: Band of Thieves"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sly 3: Honor Among Thieves", "year": 2005, "ntscCib": 25.59, "palCib": 52.81, "special": false, "note": "", "pcTitle": {"ntsc": "Sly 3 Honor Among Thieves", "pal": "Sly 3"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "gow", "name": "God of War", "games": [
+      {"name": "God of War", "year": 2005, "ntscCib": 21.30, "palCib": 27.55, "special": false, "note": "", "pcTitle": {"ntsc": "God of War", "pal": "God of War"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "God of War II", "year": 2007, "ntscCib": 22.86, "palCib": 27.57, "special": false, "note": "", "pcTitle": {"ntsc": "God of War 2", "pal": "God of War 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "God of War II Special Edition", "year": 2007, "ntscCib": null, "palCib": 52.29, "special": true, "note": "", "pcTitle": {"ntsc": "God of War 2 [Special Edition]", "pal": "God of War 2 [Special Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "re", "name": "Resident Evil", "games": [
+      {"name": "Resident Evil Code: Veronica X", "year": 2001, "ntscCib": 35.17, "palCib": 21.86, "special": false, "note": "", "pcTitle": {"ntsc": "Resident Evil Code Veronica X", "pal": "Resident Evil Code Veronica X"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil Survivor 2: Code Veronica", "year": 2002, "ntscCib": null, "palCib": 231.0, "special": false, "note": "PAL only, rare.", "pcTitle": {"ntsc": "Resident Evil Gun Survivor 2: Code Veronica", "pal": "Resident Evil Gun Survivor 2: Code Veronica"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil: Dead Aim", "year": 2003, "ntscCib": 102.34, "palCib": 49.10, "special": false, "note": "US copy is pricey.", "pcTitle": {"ntsc": "Resident Evil Dead Aim", "pal": "Resident Evil Dead Aim"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil Outbreak", "year": 2004, "ntscCib": 50.94, "palCib": 42.15, "special": false, "note": "", "pcTitle": {"ntsc": "Resident Evil Outbreak", "pal": "Resident Evil Outbreak"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil Outbreak File #2", "year": 2005, "ntscCib": 143.72, "palCib": 53.83, "special": false, "note": "One of the priciest REs on PS2.", "pcTitle": {"ntsc": "Resident Evil Outbreak File 2", "pal": "Resident Evil Outbreak File 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil 4", "year": 2005, "ntscCib": 28.80, "palCib": 24.04, "special": false, "note": "Make sure it's the standard copy: the PAL Platinum reprint sells for less.", "pcTitle": {"ntsc": "Resident Evil 4", "pal": "Resident Evil 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Resident Evil 4 Premium Edition", "year": 2005, "ntscCib": 201.66, "palCib": null, "special": true, "note": "US steelbook with extras.", "pcTitle": {"ntsc": "Resident Evil 4 [Premium Edition]", "pal": "Resident Evil 4 [Premium Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sh", "name": "Silent Hill", "games": [
+      {"name": "Silent Hill 2", "year": 2001, "ntscCib": 194.21, "palCib": 142.12, "special": false, "note": "Whole series is expensive and in demand. Watch for fakes.", "pcTitle": {"ntsc": "Silent Hill 2", "pal": "Silent Hill 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Silent Hill 3", "year": 2003, "ntscCib": 355.41, "palCib": 141.12, "special": false, "note": "", "pcTitle": {"ntsc": "Silent Hill 3", "pal": "Silent Hill 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Silent Hill 4: The Room", "year": 2004, "ntscCib": 201.69, "palCib": 86.66, "special": false, "note": "", "pcTitle": {"ntsc": "Silent Hill 4: The Room", "pal": "Silent Hill 4: The Room"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Silent Hill: Origins", "year": 2008, "ntscCib": 197.99, "palCib": 178.08, "special": false, "note": "", "pcTitle": {"ntsc": "Silent Hill Origins", "pal": "Silent Hill Origins"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Silent Hill: Shattered Memories", "year": 2010, "ntscCib": 598.30, "palCib": 352.86, "special": false, "note": "Rarest and priciest. Late release with a tiny print run.", "pcTitle": {"ntsc": "Silent Hill: Shattered Memories", "pal": "Silent Hill: Shattered Memories"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Silent Hill 2 Collector's Edition", "year": 2001, "ntscCib": null, "palCib": 137.01, "special": true, "note": "", "pcTitle": {"ntsc": "Silent Hill 2 [Collector's Edition]", "pal": "Silent Hill 2 [Collector's Edition]"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Silent Hill Collection", "year": 2006, "ntscCib": null, "palCib": 287.56, "special": true, "note": "PAL box set: 2, 3 and 4.", "pcTitle": {"ntsc": "The Silent Hill Collection", "pal": "The Silent Hill Collection"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "gt", "name": "Gran Turismo", "games": [
+      {"name": "Gran Turismo 3: A-Spec", "year": 2001, "ntscCib": 10.20, "palCib": 5.87, "special": false, "note": "", "pcTitle": {"ntsc": "Gran Turismo 3", "pal": "Gran Turismo 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Gran Turismo Concept 2002 Tokyo-Geneva", "year": 2002, "ntscCib": null, "palCib": 7.65, "special": false, "note": "PAL only.", "pcTitle": {"ntsc": "Gran Turismo Concept 2002 Tokyo-Geneva", "pal": "Gran Turismo Concept 2002 Tokyo-Geneva"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Gran Turismo 4: Prologue", "year": 2003, "ntscCib": null, "palCib": 10.50, "special": false, "note": "PAL only.", "pcTitle": {"ntsc": "Gran Turismo 4: Prologue", "pal": "Gran Turismo 4: Prologue"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Gran Turismo 4", "year": 2005, "ntscCib": 16.02, "palCib": 10.66, "special": false, "note": "", "pcTitle": {"ntsc": "Gran Turismo 4", "pal": "Gran Turismo 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Gran Turismo 4 Mazda MX-5 Edition", "year": 2005, "ntscCib": 500.00, "palCib": null, "special": true, "note": "Rare US promo edition.", "pcTitle": {"ntsc": "Gran Turismo 4 [Mazda MX-5 Edition]", "pal": "Gran Turismo 4 [Mazda MX-5 Edition]"}, "stale": {"ntsc": true, "pal": false}}
+    ]},
+    {"id": "burnout", "name": "Burnout", "games": [
+      {"name": "Burnout", "year": 2001, "ntscCib": 12.67, "palCib": 6.54, "special": false, "note": "", "pcTitle": {"ntsc": "Burnout", "pal": "Burnout"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Burnout 2: Point of Impact", "year": 2002, "ntscCib": 13.15, "palCib": 8.22, "special": false, "note": "", "pcTitle": {"ntsc": "Burnout 2 Point of Impact", "pal": "Burnout 2 Point of Impact"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Burnout 3: Takedown", "year": 2004, "ntscCib": 22.01, "palCib": 11.60, "special": false, "note": "Best-known entry.", "pcTitle": {"ntsc": "Burnout 3 Takedown", "pal": "Burnout 3 Takedown"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Burnout Revenge", "year": 2005, "ntscCib": 19.05, "palCib": 10.97, "special": false, "note": "", "pcTitle": {"ntsc": "Burnout Revenge", "pal": "Burnout Revenge"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Burnout Dominator", "year": 2007, "ntscCib": 12.65, "palCib": 9.44, "special": false, "note": "", "pcTitle": {"ntsc": "Burnout Dominator", "pal": "Burnout Dominator"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Burnout Anthology", "year": 2007, "ntscCib": 74.01, "palCib": null, "special": true, "note": "US box set.", "pcTitle": {"ntsc": "Burnout Anthology", "pal": "Burnout Anthology"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "crash", "name": "Crash Bandicoot", "games": [
+      {"name": "Crash Bandicoot: The Wrath of Cortex", "year": 2001, "ntscCib": 17.34, "palCib": 19.37, "special": false, "note": "", "pcTitle": {"ntsc": "Crash Bandicoot The Wrath of Cortex", "pal": "Crash Bandicoot The Wrath of Cortex"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash Nitro Kart", "year": 2003, "ntscCib": 11.43, "palCib": 8.76, "special": false, "note": "", "pcTitle": {"ntsc": "Crash Nitro Kart", "pal": "Crash Nitro Kart"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash Twinsanity", "year": 2004, "ntscCib": 17.98, "palCib": 12.68, "special": false, "note": "", "pcTitle": {"ntsc": "Crash Twinsanity", "pal": "Crash Twinsanity"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash Tag Team Racing", "year": 2005, "ntscCib": 11.58, "palCib": 18.03, "special": false, "note": "", "pcTitle": {"ntsc": "Crash Tag Team Racing", "pal": "Crash Tag Team Racing"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash of the Titans", "year": 2007, "ntscCib": 23.06, "palCib": 11.13, "special": false, "note": "", "pcTitle": {"ntsc": "Crash of the Titans", "pal": "Crash of the Titans"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash: Mind over Mutant", "year": 2008, "ntscCib": 31.18, "palCib": 22.05, "special": false, "note": "Last Crash on PS2 and the priciest.", "pcTitle": {"ntsc": "Crash Mind Over Mutant", "pal": "Crash Mind Over Mutant"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash Bandicoot Action Pack", "year": 2007, "ntscCib": 44.98, "palCib": 22.84, "special": true, "note": "3-game bundle.", "pcTitle": {"ntsc": "Crash Bandicoot Action Pack", "pal": "Crash Bandicoot Action Pack"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Crash of the Titans Monster Edition", "year": 2007, "ntscCib": null, "palCib": 417.87, "special": true, "note": "Rare PAL edition with figure.", "pcTitle": {"ntsc": "Crash of the Titans [Monster Edition]", "pal": "Crash of the Titans [Monster Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "spyro", "name": "Spyro", "games": [
+      {"name": "Spyro: Enter the Dragonfly", "year": 2002, "ntscCib": 12.97, "palCib": 8.43, "special": false, "note": "", "pcTitle": {"ntsc": "Spyro Enter the Dragonfly", "pal": "Spyro Enter the Dragonfly"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Spyro: A Hero's Tail", "year": 2004, "ntscCib": 20.10, "palCib": 8.64, "special": false, "note": "", "pcTitle": {"ntsc": "Spyro A Heros Tail", "pal": "Spyro A Hero's Tail"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Legend of Spyro: A New Beginning", "year": 2006, "ntscCib": 19.32, "palCib": 10.62, "special": false, "note": "", "pcTitle": {"ntsc": "Legend of Spyro A New Beginning", "pal": "Legend of Spyro A New Beginning"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Legend of Spyro: The Eternal Night", "year": 2007, "ntscCib": 25.18, "palCib": 12.00, "special": false, "note": "", "pcTitle": {"ntsc": "Legend of Spyro The Eternal Night", "pal": "Legend of Spyro The Eternal Night"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Legend of Spyro: Dawn of the Dragon", "year": 2008, "ntscCib": 55.61, "palCib": 31.45, "special": false, "note": "Last Spyro on PS2 and the priciest.", "pcTitle": {"ntsc": "Legend of Spyro Dawn of the Dragon", "pal": "Legend of Spyro: Dawn of the Dragon"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "pop", "name": "Prince of Persia", "games": [
+      {"name": "Prince of Persia: The Sands of Time", "year": 2003, "ntscCib": 13.27, "palCib": 10.68, "special": false, "note": "", "pcTitle": {"ntsc": "Prince of Persia Sands of Time", "pal": "Prince of Persia Sands of Time"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Prince of Persia: Warrior Within", "year": 2004, "ntscCib": 13.18, "palCib": 7.23, "special": false, "note": "", "pcTitle": {"ntsc": "Prince of Persia Warrior Within", "pal": "Prince of Persia Warrior Within"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Prince of Persia: The Two Thrones", "year": 2005, "ntscCib": 8.53, "palCib": 6.40, "special": false, "note": "", "pcTitle": {"ntsc": "Prince of Persia Two Thrones", "pal": "Prince of Persia Two Thrones"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Prince of Persia Trilogy", "year": 2006, "ntscCib": null, "palCib": 23.40, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "Prince of Persia Trilogy", "pal": "Prince of Persia Trilogy"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "cod", "name": "Call of Duty", "games": [
+      {"name": "Call of Duty: Finest Hour", "year": 2004, "ntscCib": 7.65, "palCib": 8.19, "special": false, "note": "", "pcTitle": {"ntsc": "Call of Duty Finest Hour", "pal": "Call of Duty Finest Hour"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Call of Duty 2: Big Red One", "year": 2005, "ntscCib": 10.57, "palCib": 8.10, "special": false, "note": "", "pcTitle": {"ntsc": "Call of Duty 2 Big Red One", "pal": "Call of Duty 2 Big Red One"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Call of Duty 3", "year": 2006, "ntscCib": 8.08, "palCib": 8.6, "special": false, "note": "", "pcTitle": {"ntsc": "Call of Duty 3", "pal": "Call of Duty 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Call of Duty: World at War – Final Fronts", "year": 2008, "ntscCib": 13.22, "palCib": 12.62, "special": false, "note": "Last CoD on PS2.", "pcTitle": {"ntsc": "Call of Duty World at War Final Fronts", "pal": "Call of Duty World at War Final Fronts"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Call of Duty Legacy", "year": 2007, "ntscCib": 18.77, "palCib": null, "special": true, "note": "US bundle.", "pcTitle": {"ntsc": "Call of Duty Legacy", "pal": "Call of Duty Legacy"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Call of Duty Trilogy", "year": 2008, "ntscCib": null, "palCib": 133.67, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "Call Of Duty Trilogy", "pal": "Call Of Duty Trilogy"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "wwe", "name": "WWE SmackDown", "games": [
+      {"name": "WWF SmackDown! Just Bring It", "year": 2001, "ntscCib": 13.49, "palCib": 5.91, "special": false, "note": "", "pcTitle": {"ntsc": "WWF Smackdown Just Bring It", "pal": "WWF Smackdown Just Bring It"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown! Shut Your Mouth", "year": 2002, "ntscCib": 18.88, "palCib": 6.75, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown Shut Your Mouth", "pal": "WWE Smackdown Shut Your Mouth"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown! Here Comes the Pain", "year": 2003, "ntscCib": 42.41, "palCib": 15.26, "special": false, "note": "Fan favourite. US copy is the priciest.", "pcTitle": {"ntsc": "WWE Smackdown Here Comes the Pain", "pal": "WWE Smackdown Here Comes the Pain"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown! vs. Raw", "year": 2004, "ntscCib": 17.20, "palCib": 9.75, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw", "pal": "WWE Smackdown vs. Raw"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown! vs. Raw 2006", "year": 2005, "ntscCib": 17.78, "palCib": 7.74, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2006", "pal": "WWE Smackdown vs. Raw 2006"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw 2007", "year": 2006, "ntscCib": 19.04, "palCib": 6.59, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2007", "pal": "WWE Smackdown vs. Raw 2007"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw 2008", "year": 2007, "ntscCib": 14.21, "palCib": 7.09, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2008", "pal": "WWE Smackdown vs. Raw 2008"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw 2009", "year": 2008, "ntscCib": 10.89, "palCib": 3.97, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2009", "pal": "WWE Smackdown vs. Raw 2009"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw 2010", "year": 2009, "ntscCib": 13.21, "palCib": 6.72, "special": false, "note": "", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2010", "pal": "WWE Smackdown vs. Raw 2010"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw 2011", "year": 2010, "ntscCib": 21.78, "palCib": 15.03, "special": false, "note": "Last one on PS2.", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw 2011", "pal": "WWE Smackdown vs. Raw 2011"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "WWE SmackDown vs. Raw Superstar Series", "year": 2008, "ntscCib": 106.49, "palCib": null, "special": true, "note": "US box set.", "pcTitle": {"ntsc": "WWE Smackdown vs. Raw Superstar Series", "pal": "WWE Smackdown vs. Raw Superstar Series"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "mk", "name": "Mortal Kombat", "games": [
+      {"name": "Mortal Kombat: Deadly Alliance", "year": 2002, "ntscCib": 18.11, "palCib": 14.64, "special": false, "note": "", "pcTitle": {"ntsc": "Mortal Kombat Deadly Alliance", "pal": "Mortal Kombat Deadly Alliance"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Mortal Kombat: Deception", "year": 2004, "ntscCib": 19.20, "palCib": 10.09, "special": false, "note": "", "pcTitle": {"ntsc": "Mortal Kombat Deception", "pal": "Mortal Kombat Deception"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Mortal Kombat: Shaolin Monks", "year": 2005, "ntscCib": 38.38, "palCib": 34.02, "special": false, "note": "Most wanted MK on PS2.", "pcTitle": {"ntsc": "Mortal Kombat Shaolin Monks", "pal": "Mortal Kombat Shaolin Monks"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Mortal Kombat: Armageddon", "year": 2006, "ntscCib": 21.39, "palCib": 33.96, "special": false, "note": "", "pcTitle": {"ntsc": "Mortal Kombat Armageddon", "pal": "Mortal Kombat Armageddon"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Mortal Kombat: Kollection", "year": 2008, "ntscCib": 83.09, "palCib": null, "special": true, "note": "US set: Deadly Alliance, Deception, Shaolin Monks.", "pcTitle": {"ntsc": "Mortal Kombat: Kollection", "pal": "Mortal Kombat: Kollection"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Mortal Kombat: Armageddon Premium Edition (Shao Khan)", "year": 2006, "ntscCib": 189.99, "palCib": null, "special": true, "note": "", "pcTitle": {"ntsc": "Mortal Kombat Armageddon [Premium Edition Shao Khan]", "pal": "Mortal Kombat Armageddon [Premium Edition Shao Khan]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "spidey", "name": "Spider-Man", "games": [
+      {"name": "Spider-Man", "year": 2002, "ntscCib": 11.42, "palCib": 8.42, "special": false, "note": "", "pcTitle": {"ntsc": "Spiderman", "pal": "Spiderman"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Spider-Man 2", "year": 2004, "ntscCib": 22.21, "palCib": 10.94, "special": false, "note": "", "pcTitle": {"ntsc": "Spiderman 2", "pal": "Spiderman 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ultimate Spider-Man", "year": 2005, "ntscCib": 47.42, "palCib": 38.08, "special": false, "note": "Priciest Spider-Man in the US.", "pcTitle": {"ntsc": "Ultimate Spiderman", "pal": "Ultimate Spiderman"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Spider-Man 3", "year": 2007, "ntscCib": 15.71, "palCib": 9.23, "special": false, "note": "", "pcTitle": {"ntsc": "Spiderman 3", "pal": "Spiderman 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Spider-Man: Friend or Foe", "year": 2007, "ntscCib": 17.95, "palCib": 24.1, "special": false, "note": "", "pcTitle": {"ntsc": "Spiderman Friend or Foe", "pal": "Spiderman Friend or Foe"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Spider-Man: Web of Shadows", "year": 2008, "ntscCib": 28.95, "palCib": 30.4, "special": false, "note": "Last one on PS2.", "pcTitle": {"ntsc": "Spiderman Web of Shadows", "pal": "Spiderman Web of Shadows"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ultimate Spider-Man Limited Edition", "year": 2005, "ntscCib": 125.59, "palCib": 234.59, "special": true, "note": "", "pcTitle": {"ntsc": "Ultimate Spiderman [Limited Edition]", "pal": "Ultimate Spiderman [Limited Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "dw", "name": "Dynasty Warriors", "games": [
+      {"name": "Dynasty Warriors 2", "year": 2000, "ntscCib": 18.48, "palCib": 18.91, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 2", "pal": "Dynasty Warriors 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 3", "year": 2001, "ntscCib": 16.81, "palCib": 11.58, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 3", "pal": "Dynasty Warriors 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 3: Xtreme Legends", "year": 2002, "ntscCib": 26.25, "palCib": 14.67, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 3 Xtreme Legends", "pal": "Dynasty Warriors 3 Xtreme Legends"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 4", "year": 2003, "ntscCib": 16.81, "palCib": 10.66, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 4", "pal": "Dynasty Warriors 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 4: Xtreme Legends", "year": 2003, "ntscCib": 20.04, "palCib": 11.22, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 4 Xtreme Legends", "pal": "Dynasty Warriors 4 Xtreme Legends"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 4: Empires", "year": 2004, "ntscCib": 14.77, "palCib": 8.79, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 4 Empires", "pal": "Dynasty Warriors 4 Empires"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 5", "year": 2005, "ntscCib": 18.59, "palCib": 11.30, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 5", "pal": "Dynasty Warriors 5"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 5: Xtreme Legends", "year": 2005, "ntscCib": 32.46, "palCib": 53.0, "special": false, "note": "Priciest main entry. Complete PAL copies are in demand.", "pcTitle": {"ntsc": "Dynasty Warriors 5 Xtreme Legend", "pal": "Dynasty Warriors 5 Xtreme Legend"}, "stale": {"ntsc": false, "pal": true}},
+      {"name": "Dynasty Warriors 5: Empires", "year": 2006, "ntscCib": 22.97, "palCib": 14.46, "special": false, "note": "", "pcTitle": {"ntsc": "Dynasty Warriors 5 Empires", "pal": "Dynasty Warriors 5 Empires"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors 6", "year": 2008, "ntscCib": 23.48, "palCib": null, "special": false, "note": "Last mainline entry on PS2.", "pcTitle": {"ntsc": "Dynasty Warriors 6", "pal": "Dynasty Warriors 6"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Dynasty Warriors: Gundam 2", "year": 2008, "ntscCib": 61.73, "palCib": null, "special": true, "note": "Gundam spin-off. US only on PS2.", "pcTitle": {"ntsc": "Dynasty Warriors: Gundam 2", "pal": "Dynasty Warriors: Gundam 2"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "oni", "name": "Onimusha", "games": [
+      {"name": "Onimusha: Warlords", "year": 2001, "ntscCib": 17.77, "palCib": 12.92, "special": false, "note": "", "pcTitle": {"ntsc": "Onimusha Warlords", "pal": "Onimusha Warlords"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha 2: Samurai's Destiny", "year": 2002, "ntscCib": 16.84, "palCib": 15.02, "special": false, "note": "", "pcTitle": {"ntsc": "Onimusha 2", "pal": "Onimusha 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha Blade Warriors", "year": 2003, "ntscCib": 39.35, "palCib": 43.25, "special": false, "note": "Fighting spin-off.", "pcTitle": {"ntsc": "Onimusha Blade Warriors", "pal": "Onimusha Blade Warriors"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha 3: Demon Siege", "year": 2004, "ntscCib": 34.19, "palCib": 18.59, "special": false, "note": "", "pcTitle": {"ntsc": "Onimusha 3 Demon Siege", "pal": "Onimusha 3 Demon Siege"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha: Dawn of Dreams", "year": 2006, "ntscCib": 70.20, "palCib": 34.14, "special": false, "note": "Last Onimusha on PS2 and the priciest. 4 discs, check they're all there.", "pcTitle": {"ntsc": "Onimusha Dawn of Dreams", "pal": "Onimusha Dawn of Dreams"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha: The Essentials", "year": 2006, "ntscCib": 103.13, "palCib": null, "special": true, "note": "US set: Warlords, 2 and 3.", "pcTitle": {"ntsc": "Onimusha The Essentials", "pal": "Onimusha The Essentials"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Onimusha 3: Demon Siege Special Edition", "year": 2004, "ntscCib": null, "palCib": 49.89, "special": true, "note": "", "pcTitle": {"ntsc": "Onimusha 3: Demon Siege [Special Edition]", "pal": "Onimusha 3: Demon Siege [Special Edition]"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "worms", "name": "Worms", "games": [
+      {"name": "Worms Blast", "year": 2002, "ntscCib": null, "palCib": 5.17, "special": false, "note": "", "pcTitle": {"ntsc": "Worms Blast", "pal": "Worms Blast"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Worms 3D", "year": 2003, "ntscCib": 12.92, "palCib": 7.32, "special": false, "note": "", "pcTitle": {"ntsc": "Worms 3D", "pal": "Worms 3D"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Worms Forts: Under Siege", "year": 2005, "ntscCib": 9.64, "palCib": 4.53, "special": false, "note": "", "pcTitle": {"ntsc": "Worms Forts Under Siege", "pal": "Worms Forts Under Siege"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "persona", "name": "Persona", "games": [
+      {"name": "Persona 3", "year": 2007, "ntscCib": 88.37, "palCib": 92.63, "special": false, "note": "Original release. PAL copies published by Koei in 2008.", "pcTitle": {"ntsc": "Shin Megami Tensei: Persona 3", "pal": "Shin Megami Tensei: Persona 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Persona 3 FES", "year": 2008, "ntscCib": 53.66, "palCib": 136.10, "special": false, "note": "", "pcTitle": {"ntsc": "Shin Megami Tensei: Persona 3 FES", "pal": "Shin Megami Tensei: Persona 3 FES"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Persona 4", "year": 2008, "ntscCib": 58.29, "palCib": 62.70, "special": false, "note": "", "pcTitle": {"ntsc": "Persona 4", "pal": "Shin Megami Tensei: Persona 4"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "smt", "name": "Shin Megami Tensei", "games": [
+      {"name": "Shin Megami Tensei: Nocturne", "year": 2004, "ntscCib": 28.96, "palCib": 30.98, "special": false, "note": "PAL title: Lucifer's Call. Dante from Devil May Cry appears.", "pcTitle": {"ntsc": "Shin Megami Tensei: Nocturne", "pal": "Shin Megami Tensei: Lucifer's Call"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Digital Devil Saga", "year": 2005, "ntscCib": 50.51, "palCib": 56.96, "special": false, "note": "", "pcTitle": {"ntsc": "Shin Megami Tensei: Digital Devil Saga", "pal": "Shin Megami Tensei: Digital Devil Saga"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Digital Devil Saga 2", "year": 2005, "ntscCib": 39.63, "palCib": 51.06, "special": false, "note": "", "pcTitle": {"ntsc": "Shin Megami Tensei: Digital Devil Saga 2", "pal": "Shin Megami Tensei: Digital Devil Saga 2"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "moh", "name": "Medal of Honor", "games": [
+      {"name": "Medal of Honor: Frontline", "year": 2002, "ntscCib": 10.11, "palCib": 6.39, "special": false, "note": "", "pcTitle": {"ntsc": "Medal of Honor Frontline", "pal": "Medal of Honor Frontline"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Medal of Honor: Rising Sun", "year": 2003, "ntscCib": 9.45, "palCib": 8.18, "special": false, "note": "", "pcTitle": {"ntsc": "Medal of Honor Rising Sun", "pal": "Medal of Honor Rising Sun"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Medal of Honor: European Assault", "year": 2005, "ntscCib": 8.20, "palCib": 5.79, "special": false, "note": "", "pcTitle": {"ntsc": "Medal of Honor European Assault", "pal": "Medal of Honor European Assault"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Medal of Honor: Vanguard", "year": 2007, "ntscCib": 10.88, "palCib": 11.09, "special": false, "note": "", "pcTitle": {"ntsc": "Medal of Honor Vanguard", "pal": "Medal of Honor Vanguard"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "hitman", "name": "Hitman", "games": [
+      {"name": "Hitman 2: Silent Assassin", "year": 2002, "ntscCib": 7.71, "palCib": 3.59, "special": false, "note": "", "pcTitle": {"ntsc": "Hitman 2", "pal": "Hitman 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Hitman: Contracts", "year": 2004, "ntscCib": 8.04, "palCib": 5.73, "special": false, "note": "", "pcTitle": {"ntsc": "Hitman Contracts", "pal": "Hitman Contracts"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Hitman: Blood Money", "year": 2006, "ntscCib": 10.07, "palCib": 7.70, "special": false, "note": "", "pcTitle": {"ntsc": "Hitman Blood Money", "pal": "Hitman Blood Money"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sc", "name": "Splinter Cell", "games": [
+      {"name": "Splinter Cell", "year": 2003, "ntscCib": 9.28, "palCib": 5.10, "special": false, "note": "", "pcTitle": {"ntsc": "Splinter Cell", "pal": "Splinter Cell"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Splinter Cell: Pandora Tomorrow", "year": 2004, "ntscCib": 9.63, "palCib": null, "special": false, "note": "", "pcTitle": {"ntsc": "Splinter Cell Pandora Tomorrow", "pal": "Splinter Cell Pandora Tomorrow"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Splinter Cell: Chaos Theory", "year": 2005, "ntscCib": 10.99, "palCib": 4.70, "special": false, "note": "", "pcTitle": {"ntsc": "Splinter Cell Chaos Theory", "pal": "Splinter Cell Chaos Theory"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Splinter Cell: Double Agent", "year": 2006, "ntscCib": 10.66, "palCib": 6.05, "special": false, "note": "", "pcTitle": {"ntsc": "Splinter Cell Double Agent", "pal": "Splinter Cell Double Agent"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sw", "name": "Star Wars", "games": [
+      {"name": "Star Wars: Starfighter", "year": 2001, "ntscCib": 8.99, "palCib": 6.20, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Starfighter", "pal": "Star Wars Starfighter"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Super Bombad Racing", "year": 2001, "ntscCib": 18.47, "palCib": 8.65, "special": false, "note": "Kart racer.", "pcTitle": {"ntsc": "Star Wars Super Bombad Racing", "pal": "Star Wars Super Bombad Racing"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Racer Revenge", "year": 2002, "ntscCib": 19.99, "palCib": 12.24, "special": false, "note": "Podracing.", "pcTitle": {"ntsc": "Star Wars Racer Revenge", "pal": "Star Wars Racer Revenge"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Jedi Starfighter", "year": 2002, "ntscCib": 8.83, "palCib": 5.49, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Jedi Starfighter", "pal": "Star Wars Jedi Starfighter"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Bounty Hunter", "year": 2002, "ntscCib": 14.17, "palCib": 9.29, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Bounty Hunter", "pal": "Star Wars Bounty Hunter"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: The Clone Wars", "year": 2002, "ntscCib": 10.93, "palCib": 12.49, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Clone Wars", "pal": "Star Wars Clone Wars"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Battlefront", "year": 2004, "ntscCib": 14.14, "palCib": 11.45, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Battlefront", "pal": "Star Wars Battlefront"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Star Wars", "year": 2005, "ntscCib": 10.59, "palCib": 11.97, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Star Wars", "pal": "LEGO Star Wars"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Episode III Revenge of the Sith", "year": 2005, "ntscCib": 12.99, "palCib": 9.37, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Episode III Revenge of the Sith", "pal": "Star Wars Episode III Revenge of the Sith"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: Battlefront II", "year": 2005, "ntscCib": 12.73, "palCib": 12.36, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Battlefront 2", "pal": "Star Wars Battlefront 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Star Wars II: The Original Trilogy", "year": 2006, "ntscCib": 10.01, "palCib": 3.35, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Star Wars II Original Trilogy", "pal": "LEGO Star Wars II Original Trilogy"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars: The Force Unleashed", "year": 2008, "ntscCib": 13.95, "palCib": 6.58, "special": false, "note": "Last big Star Wars game on PS2.", "pcTitle": {"ntsc": "Star Wars The Force Unleashed", "pal": "Star Wars: The Force Unleashed"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Star Wars The Clone Wars: Republic Heroes", "year": 2009, "ntscCib": 9.39, "palCib": null, "special": false, "note": "", "pcTitle": {"ntsc": "Star Wars Clone Wars: Republic Heroes", "pal": "Star Wars Clone Wars: Republic Heroes"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "lego", "name": "LEGO", "games": [
+      {"name": "LEGO Star Wars", "year": 2005, "ntscCib": 10.59, "palCib": 11.97, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Star Wars", "pal": "LEGO Star Wars"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Star Wars II: The Original Trilogy", "year": 2006, "ntscCib": 10.01, "palCib": 3.35, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Star Wars II Original Trilogy", "pal": "LEGO Star Wars II Original Trilogy"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Indiana Jones", "year": 2008, "ntscCib": 9.65, "palCib": 6.47, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Indiana Jones The Original Adventures", "pal": "LEGO Indiana Jones: The Original Adventures"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Batman", "year": 2008, "ntscCib": 9.78, "palCib": 5.96, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Batman The Videogame", "pal": "LEGO Batman The Video Game"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "simpsons", "name": "The Simpsons", "games": [
+      {"name": "The Simpsons: Road Rage", "year": 2001, "ntscCib": 18.72, "palCib": 16.43, "special": false, "note": "", "pcTitle": {"ntsc": "The Simpsons Road Rage", "pal": "The Simpsons Road Rage"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Simpsons: Hit & Run", "year": 2003, "ntscCib": 68.84, "palCib": 27.51, "special": false, "note": "Most wanted Simpsons game.", "pcTitle": {"ntsc": "The Simpsons Hit and Run", "pal": "The Simpsons Hit and Run"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Simpsons Skateboarding", "year": 2002, "ntscCib": 29.12, "palCib": 4.87, "special": false, "note": "", "pcTitle": {"ntsc": "The Simpsons Skateboarding", "pal": "The Simpsons Skateboarding"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Simpsons Game", "year": 2007, "ntscCib": 29.77, "palCib": 14.65, "special": false, "note": "", "pcTitle": {"ntsc": "The Simpsons Game", "pal": "The Simpsons Game"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "thps", "name": "Tony Hawk's", "games": [
+      {"name": "Tony Hawk's Pro Skater 3", "year": 2001, "ntscCib": 11.79, "palCib": 13.39, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk 3", "pal": "Tony Hawk 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's Pro Skater 4", "year": 2002, "ntscCib": 11.05, "palCib": 11.86, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk 4", "pal": "Tony Hawk 4"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's Underground", "year": 2003, "ntscCib": 19.46, "palCib": 13.25, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk Underground", "pal": "Tony Hawk Underground"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's Underground 2", "year": 2004, "ntscCib": 21.99, "palCib": 12.92, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk Underground 2", "pal": "Tony Hawk Underground 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's American Wasteland", "year": 2005, "ntscCib": 20.89, "palCib": 11.91, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk American Wasteland", "pal": "Tony Hawk American Wasteland"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's Project 8", "year": 2006, "ntscCib": 7.46, "palCib": 8.8, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk Project 8", "pal": "Tony Hawk Project 8"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Tony Hawk's Proving Ground", "year": 2007, "ntscCib": 10.59, "palCib": 11.87, "special": false, "note": "", "pcTitle": {"ntsc": "Tony Hawk Proving Ground", "pal": "Tony Hawk's Proving Ground"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ssx", "name": "SSX", "games": [
+      {"name": "SSX", "year": 2000, "ntscCib": 12.17, "palCib": 9.10, "special": false, "note": "", "pcTitle": {"ntsc": "SSX", "pal": "SSX"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SSX Tricky", "year": 2001, "ntscCib": 29.27, "palCib": 16.85, "special": false, "note": "Fan favourite.", "pcTitle": {"ntsc": "SSX Tricky", "pal": "SSX Tricky"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SSX 3", "year": 2003, "ntscCib": 19.19, "palCib": 7.27, "special": false, "note": "", "pcTitle": {"ntsc": "SSX 3", "pal": "SSX 3"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "SSX On Tour", "year": 2005, "ntscCib": 11.55, "palCib": 6.45, "special": false, "note": "", "pcTitle": {"ntsc": "SSX On Tour", "pal": "SSX On Tour"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ape", "name": "Ape Escape", "games": [
+      {"name": "Ape Escape 2", "year": 2003, "ntscCib": 72.78, "palCib": 26.29, "special": false, "note": "", "pcTitle": {"ntsc": "Ape Escape 2", "pal": "Ape Escape 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ape Escape 3", "year": 2006, "ntscCib": 70.69, "palCib": 79.77, "special": false, "note": "", "pcTitle": {"ntsc": "Ape Escape 3", "pal": "Ape Escape 3"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "maxpayne", "name": "Max Payne", "games": [
+      {"name": "Max Payne", "year": 2001, "ntscCib": 11.36, "palCib": 9.53, "special": false, "note": "", "pcTitle": {"ntsc": "Max Payne", "pal": "Max Payne"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Max Payne 2: The Fall of Max Payne", "year": 2003, "ntscCib": 22.50, "palCib": 11.54, "special": false, "note": "", "pcTitle": {"ntsc": "Max Payne 2 Fall of Max Payne", "pal": "Max Payne 2 Fall of Max Payne"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "soulcal", "name": "Soulcalibur", "games": [
+      {"name": "Soulcalibur II", "year": 2003, "ntscCib": 19.90, "palCib": 6.13, "special": false, "note": "", "pcTitle": {"ntsc": "Soul Calibur II", "pal": "Soul Calibur II"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Soulcalibur III", "year": 2005, "ntscCib": 18.95, "palCib": 13.19, "special": false, "note": "", "pcTitle": {"ntsc": "Soul Calibur III", "pal": "Soul Calibur III"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ts", "name": "TimeSplitters", "games": [
+      {"name": "TimeSplitters", "year": 2000, "ntscCib": 18.22, "palCib": 9.63, "special": false, "note": "", "pcTitle": {"ntsc": "Time Splitters", "pal": "Time Splitters"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "TimeSplitters 2", "year": 2002, "ntscCib": 23.15, "palCib": 12.86, "special": false, "note": "", "pcTitle": {"ntsc": "Time Splitters 2", "pal": "Time Splitters 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "TimeSplitters: Future Perfect", "year": 2005, "ntscCib": 36.98, "palCib": 14.81, "special": false, "note": "", "pcTitle": {"ntsc": "Time Splitters Future Perfect", "pal": "Time Splitters Future Perfect"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "pz", "name": "Project Zero / Fatal Frame", "games": [
+      {"name": "Fatal Frame", "year": 2002, "ntscCib": 127.80, "palCib": 69.08, "special": false, "note": "PAL title: Project Zero.", "pcTitle": {"ntsc": "Fatal Frame", "pal": "Project Zero"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Fatal Frame II: Crimson Butterfly", "year": 2003, "ntscCib": 143.32, "palCib": 127.69, "special": false, "note": "PAL title: Project Zero II.", "pcTitle": {"ntsc": "Fatal Frame 2", "pal": "Project Zero 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Fatal Frame III: The Tormented", "year": 2005, "ntscCib": 145.86, "palCib": 192.26, "special": false, "note": "PAL title: Project Zero 3. Scarce and pricey.", "pcTitle": {"ntsc": "Fatal Frame 3 Tormented", "pal": "Project Zero 3"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "cv", "name": "Castlevania", "games": [
+      {"name": "Castlevania: Lament of Innocence", "year": 2003, "ntscCib": 47.06, "palCib": 59.80, "special": false, "note": "", "pcTitle": {"ntsc": "Castlevania Lament of Innocence", "pal": "Castlevania Lament of Innocence"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Castlevania: Curse of Darkness", "year": 2005, "ntscCib": 92.21, "palCib": 96.03, "special": false, "note": "", "pcTitle": {"ntsc": "Castlevania Curse of Darkness", "pal": "Castlevania Curse of Darkness"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "hack", "name": ".hack", "games": [
+      {"name": ".hack//Infection", "year": 2003, "ntscCib": 30.57, "palCib": 34.69, "special": false, "note": "Part 1 of 4.", "pcTitle": {"ntsc": ".hack Infection", "pal": ".hack Infection"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": ".hack//Mutation", "year": 2003, "ntscCib": 55.49, "palCib": 55.93, "special": false, "note": "Part 2 of 4.", "pcTitle": {"ntsc": ".hack Mutation", "pal": ".hack Mutation"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": ".hack//Outbreak", "year": 2003, "ntscCib": 89.37, "palCib": 69.15, "special": false, "note": "Part 3 of 4.", "pcTitle": {"ntsc": ".hack Outbreak", "pal": ".hack Outbreak"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": ".hack//Quarantine", "year": 2004, "ntscCib": 411.41, "palCib": 121.25, "special": false, "note": "Part 4 of 4.", "pcTitle": {"ntsc": ".hack Quarantine", "pal": ".hack Quarantine"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "gh", "name": "Guitar Hero", "games": [
+      {"name": "Guitar Hero", "year": 2005, "ntscCib": 10.97, "palCib": 9.15, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero", "pal": "Guitar Hero"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Guitar Hero II", "year": 2006, "ntscCib": 8.52, "palCib": 12.12, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero II", "pal": "Guitar Hero II"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Guitar Hero III: Legends of Rock", "year": 2007, "ntscCib": 8.63, "palCib": 8.10, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero III Legends of Rock", "pal": "Guitar Hero III: Legends of Rock"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Guitar Hero: Aerosmith", "year": 2008, "ntscCib": 9.14, "palCib": 6.12, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero Aerosmith", "pal": "Guitar Hero: Aerosmith"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Guitar Hero World Tour", "year": 2008, "ntscCib": 12.31, "palCib": 6.09, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero World Tour", "pal": "Guitar Hero World Tour"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Guitar Hero: Metallica", "year": 2009, "ntscCib": 38.11, "palCib": 21.90, "special": false, "note": "Game disc only, without the guitar.", "pcTitle": {"ntsc": "Guitar Hero: Metallica", "pal": "Guitar Hero Metallica"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sonic", "name": "Sonic", "games": [
+      {"name": "Sonic Heroes", "year": 2004, "ntscCib": 18.96, "palCib": 12.51, "special": false, "note": "", "pcTitle": {"ntsc": "Sonic Heroes", "pal": "Sonic Heroes"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sonic Mega Collection Plus", "year": 2004, "ntscCib": 11.40, "palCib": 9.99, "special": false, "note": "", "pcTitle": {"ntsc": "Sonic Mega Collection Plus", "pal": "Sonic Mega Collection Plus"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shadow the Hedgehog", "year": 2005, "ntscCib": 38.15, "palCib": 16.83, "special": false, "note": "", "pcTitle": {"ntsc": "Shadow the Hedgehog", "pal": "Shadow the Hedgehog"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sonic Riders", "year": 2006, "ntscCib": 21.51, "palCib": 10.85, "special": false, "note": "", "pcTitle": {"ntsc": "Sonic Riders", "pal": "Sonic Riders"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sonic Riders: Zero Gravity", "year": 2008, "ntscCib": 25.02, "palCib": 18.92, "special": false, "note": "Sequel to Sonic Riders. Late PS2 release.", "pcTitle": {"ntsc": "Sonic Riders Zero Gravity", "pal": "Sonic Riders: Zero Gravity"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Sonic Unleashed", "year": 2008, "ntscCib": 16.05, "palCib": 9.42, "special": false, "note": "", "pcTitle": {"ntsc": "Sonic Unleashed", "pal": "Sonic Unleashed"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "lotr", "name": "Lord of the Rings", "games": [
+      {"name": "The Lord of the Rings: The Two Towers", "year": 2002, "ntscCib": 12.64, "palCib": 6.23, "special": false, "note": "", "pcTitle": {"ntsc": "Lord of the Rings Two Towers", "pal": "Lord of the Rings Two Towers"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Lord of the Rings: The Return of the King", "year": 2003, "ntscCib": 16.05, "palCib": 14.05, "special": false, "note": "", "pcTitle": {"ntsc": "Lord of the Rings Return of the King", "pal": "Lord of the Rings Return of the King"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Lord of the Rings: The Third Age", "year": 2004, "ntscCib": 22.91, "palCib": 14.42, "special": false, "note": "", "pcTitle": {"ntsc": "Lord of the Rings: The Third Age", "pal": "Lord of the Rings: The Third Age"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ace", "name": "Ace Combat", "games": [
+      {"name": "Ace Combat 04: Shattered Skies", "year": 2001, "ntscCib": 10.52, "palCib": 19.40, "special": false, "note": "PAL title: Ace Combat: Distant Thunder.", "pcTitle": {"ntsc": "Ace Combat 4", "pal": "Ace Combat: Distant Thunder"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ace Combat 5: The Unsung War", "year": 2004, "ntscCib": 12.42, "palCib": 13.28, "special": false, "note": "PAL title: Ace Combat: Squadron Leader.", "pcTitle": {"ntsc": "Ace Combat 5 Unsung War", "pal": "Ace Combat: Squadron Leader"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ace Combat Zero: The Belkan War", "year": 2006, "ntscCib": 66.48, "palCib": 19.37, "special": false, "note": "", "pcTitle": {"ntsc": "Ace Combat Zero", "pal": "Ace Combat: The Belkan War"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "dah", "name": "Destroy All Humans!", "games": [
+      {"name": "Destroy All Humans!", "year": 2005, "ntscCib": 15.63, "palCib": 6.65, "special": false, "note": "", "pcTitle": {"ntsc": "Destroy All Humans", "pal": "Destroy All Humans"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Destroy All Humans! 2", "year": 2006, "ntscCib": 10.23, "palCib": 7.29, "special": false, "note": "", "pcTitle": {"ntsc": "Destroy All Humans 2", "pal": "Destroy All Humans 2"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "zoe", "name": "Zone of the Enders", "games": [
+      {"name": "Zone of the Enders", "year": 2001, "ntscCib": 20.42, "palCib": 8.98, "special": false, "note": "", "pcTitle": {"ntsc": "Zone of the Enders", "pal": "Zone of the Enders"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Zone of the Enders: The 2nd Runner", "year": 2003, "ntscCib": 29.38, "palCib": 20.20, "special": false, "note": "", "pcTitle": {"ntsc": "Zone of the Enders 2nd Runner", "pal": "Zone of the Enders 2nd Runner"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "mc", "name": "Midnight Club", "games": [
+      {"name": "Midnight Club: Street Racing", "year": 2000, "ntscCib": 10.46, "palCib": 10.97, "special": false, "note": "", "pcTitle": {"ntsc": "Midnight Club Street Racing", "pal": "Midnight Club Street Racing"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Midnight Club II", "year": 2003, "ntscCib": 19.00, "palCib": 11.23, "special": false, "note": "", "pcTitle": {"ntsc": "Midnight Club 2", "pal": "Midnight Club 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Midnight Club 3: DUB Edition", "year": 2005, "ntscCib": 36.29, "palCib": 15.69, "special": false, "note": "", "pcTitle": {"ntsc": "Midnight Club 3 Dub Edition", "pal": "Midnight Club 3 Dub Edition"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Midnight Club 3: DUB Edition Remix", "year": 2006, "ntscCib": 41.33, "palCib": 28.98, "special": false, "note": "Expanded re-release of DUB Edition with more cars, songs and the Tokyo city.", "pcTitle": {"ntsc": "Midnight Club 3 Dub Edition Remix", "pal": "Midnight Club 3 Dub Edition Remix"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "defjam", "name": "Def Jam", "games": [
+      {"name": "Def Jam Vendetta", "year": 2003, "ntscCib": 47.69, "palCib": 18.69, "special": false, "note": "", "pcTitle": {"ntsc": "Def Jam Vendetta", "pal": "Def Jam Vendetta"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Def Jam: Fight for NY", "year": 2004, "ntscCib": 207.92, "palCib": 82.07, "special": false, "note": "", "pcTitle": {"ntsc": "Def Jam Fight for NY", "pal": "Def Jam Fight for NY"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sims", "name": "The Sims", "games": [
+      {"name": "The Sims", "year": 2003, "ntscCib": 8.76, "palCib": 6.61, "special": false, "note": "", "pcTitle": {"ntsc": "The Sims", "pal": "The Sims"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims: Bustin' Out", "year": 2003, "ntscCib": 8.00, "palCib": 2.92, "special": false, "note": "", "pcTitle": {"ntsc": "The Sims Bustin Out", "pal": "The Sims Bustin Out"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Urbz: Sims in the City", "year": 2004, "ntscCib": 17.47, "palCib": 8.56, "special": false, "note": "", "pcTitle": {"ntsc": "The Urbz Sims in the City", "pal": "The Urbz Sims in the City"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims 2", "year": 2005, "ntscCib": 14.77, "palCib": 5.10, "special": false, "note": "", "pcTitle": {"ntsc": "The Sims 2", "pal": "The Sims 2"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims 2: Pets", "year": 2006, "ntscCib": 8.24, "palCib": 4.86, "special": false, "note": "", "pcTitle": {"ntsc": "The Sims 2: Pets", "pal": "The Sims 2: Pets"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims 2: Castaway", "year": 2007, "ntscCib": 19.99, "palCib": 7.59, "special": false, "note": "Last Sims on PS2.", "pcTitle": {"ntsc": "The Sims 2: Castaway", "pal": "The Sims 2: Castaway"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims Collection", "year": 2005, "ntscCib": null, "palCib": 33.42, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "The Sims Collection", "pal": "The Sims Collection"}, "stale": {"ntsc": false, "pal": false}},
+      {"name": "The Sims 2 Triple Collection 2008", "year": 2008, "ntscCib": null, "palCib": 34.07, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "The Sims 2 [Triple Collection 2008]", "pal": "The Sims 2 [Triple Collection 2008]"}, "stale": {"ntsc": false, "pal": false}}
+    ]}
+  ]
+}

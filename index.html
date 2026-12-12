@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kanz Retro PS2 Guide</title>
+<meta name="description" content="PS2 series price guide in SAR for complete copies, PAL (UK) and NTSC (US). Works offline.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1020" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PS2 Guide">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>PS2 Series <span>Price Guide</span></h1>
+    <p id="intro">Tap a series to see every entry, ranked from most to least expensive. Approximate prices in SAR for complete copies (disc, case and manual) in good condition or better.</p>
+    <div class="status">
+      <span id="updated">Loading prices…</span>
+      <span id="offline" class="badge" hidden>Offline</span>
+      <button id="refresh" class="pill" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.6 2.2v3.1h-3.1"/></svg><span>Refresh prices</span></button>
+      <button id="install" class="pill" type="button" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10"/></svg><span>Install app</span></button>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="Search a game… e.g. Tenkaichi" autocomplete="off" aria-label="Search a game">
+    <div class="toggles">
+      <div class="seg" role="group" aria-label="Region">
+        <button data-region="pal" aria-pressed="true">PAL (UK)</button>
+        <button data-region="ntsc" aria-pressed="false">NTSC (US)</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="out" class="series"><div class="empty">Loading prices…</div></main>
+
+  <footer id="foot"></footer>
+</div>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <h3 id="sheet-title"></h3>
+    <div id="sheet-body" class="sheet-body"></div>
+    <div class="sheet-foot"><button id="sheet-close" class="pill solid" type="button">OK</button></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
