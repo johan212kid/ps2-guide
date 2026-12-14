@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14",
-  "source": {"page": "https://claude.ai/artifact/KhJ5cEkWfFUjBsjUToV8Q1", "version": "1797269585-d3b7"},
+  "lastUpdated": "2026-12-15",
+  "source": {"page": "https://claude.ai/artifact/KhJ5cEkWfFUjBsjUToV8Q1", "version": "1797283352-c6f9"},
   "usdToSar": 3.75,
   "intro": "Tap a series to see every entry, ranked from most to least expensive. Approximate prices in SAR for complete copies (disc, case and manual) in average condition or better.",
   "footer": ["Source for PAL complete prices: our own average of eBay UK sold listings from UK sellers (about the last 90 days), December 2026. Only complete UK PAL copies count: disc, case and manual, in average condition or better. Platinum, non-UK (French, German and other European), NTSC, sealed, disc-only, no-manual, damaged, bundle and Best Offer sales are left out. Each price is the mean of the latest 20 such sales at most; expensive games, special editions and box sets were checked listing by listing (photos and description). Item price without postage, converted at 1 GBP = 1.2957 USD and 1 USD = 3.75 SAR, rounded to the nearest 5 SAR. NTSC prices are PriceCharting figures and were not re-checked.", "\"Old price\" means no clean complete UK sale was found in the last 90 days, so the previous figure is kept.", "Gulf market prices can differ. Use this guide for the ranking and rough value of each entry."],
@@ -194,7 +194,7 @@
       {"name": "Resident Evil Outbreak", "year": 2004, "ntscCib": 50.94, "palCib": 28.00, "special": false, "note": "", "pcTitle": {"ntsc": "Resident Evil Outbreak", "pal": "Resident Evil Outbreak"}, "stale": {"ntsc": false, "pal": false}},
       {"name": "Resident Evil Outbreak File #2", "year": 2005, "ntscCib": 143.72, "palCib": 59.03, "special": false, "note": "One of the priciest REs on PS2.", "pcTitle": {"ntsc": "Resident Evil Outbreak File 2", "pal": "Resident Evil Outbreak File 2"}, "stale": {"ntsc": false, "pal": false}},
       {"name": "Resident Evil 4", "year": 2005, "ntscCib": 28.80, "palCib": 22.20, "special": false, "note": "Make sure it's the standard copy: the PAL Platinum reprint sells for less.", "pcTitle": {"ntsc": "Resident Evil 4", "pal": "Resident Evil 4"}, "stale": {"ntsc": false, "pal": false}},
-      {"name": "Resident Evil 4 Premium Edition", "year": 2005, "ntscCib": 201.66, "palCib": 44.38, "special": true, "note": "US steelbook with extras.", "pcTitle": {"ntsc": "Resident Evil 4 [Premium Edition]", "pal": "Resident Evil 4 [Premium Edition]"}, "stale": {"ntsc": false, "pal": false}}
+      {"name": "Resident Evil 4 Premium Edition", "year": 2005, "ntscCib": 201.66, "palCib": 44.38, "special": true, "note": "US steelbook with extras. PAL copy: UK Limited Edition steelbook with Mini Guide.", "pcTitle": {"ntsc": "Resident Evil 4 [Premium Edition]", "pal": "Resident Evil 4 [Premium Edition]"}, "stale": {"ntsc": false, "pal": false}}
     ]},
     {"id": "sh", "name": "Silent Hill", "games": [
       {"name": "Silent Hill 2", "year": 2001, "ntscCib": 194.21, "palCib": 103.10, "special": false, "note": "Whole series is expensive and in demand. Watch for fakes.", "pcTitle": {"ntsc": "Silent Hill 2", "pal": "Silent Hill 2"}, "stale": {"ntsc": false, "pal": false}},
