@@ -3,7 +3,7 @@
    - Prices: the copy saved on the device. The app never fetches prices by itself; only the Refresh button
      asks for a new copy (data/prices.json?fresh=...), which goes straight to the network.
    - Fonts: the two Google fonts are saved on the first visit. */
-const SHELL_CACHE = 'ps2-shell-v1';
+const SHELL_CACHE = 'ps2-shell-v2';
 const DATA_CACHE = 'ps2-data-v1';
 const FONT_CACHE = 'ps2-fonts-v1';
 const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest',

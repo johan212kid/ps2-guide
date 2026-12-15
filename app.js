@@ -22,6 +22,12 @@
   const toSar = (usd, rate) => usd == null ? null : Math.max(5, Math.round(usd * rate / 5) * 5);
   const usdOf = (g, region) => region === 'ntsc' ? g.ntscCib : g.palCib;
   const priceOf = g => toSar(usdOf(g, state.region), DATA.usdToSar || 3.75);
+  // Each region shows its own title; the other region's title goes in the note line, as on the original page.
+  const nameIn = (g, region) => (g.names && g.names[region]) || g.name;
+  const noteOf = g => {
+    const other = state.region === 'ntsc' ? 'pal' : 'ntsc', a = nameIn(g, other);
+    return [a !== nameIn(g, state.region) ? `${other === 'pal' ? 'PAL' : 'US'} title: ${a}.` : '', g.note].filter(Boolean).join(' ');
+  };
   const fmtDate = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}` : 'unknown date'; };
 
   // Same PriceCharting link as the original page: the game's page for the region shown, or the other region if it has no price there.
@@ -65,13 +71,14 @@
           (g.special ? '<span class="tag sp">Special edition</span>' : '') + (old ? '<span class="tag old">Old price</span>' : '');
         const price = r.p == null ? '<span class="na">No price data</span>' : `<strong>${r.p}</strong><span>SAR</span>`;
         const u = pcLink(g);
-        const title = u ? `<a class="gname" href="${esc(u)}" target="_blank" rel="noopener">${esc(g.name)}</a>` : `<b>${esc(g.name)}</b>`;
+        const shown = nameIn(g, state.region), note = noteOf(g);
+        const title = u ? `<a class="gname" href="${esc(u)}" target="_blank" rel="noopener">${esc(shown)}</a>` : `<b>${esc(shown)}</b>`;
         h += `<div class="row ${isTop ? 'top' : ''} ${isLow ? 'bottom' : ''}">
         <div class="rank">${r.p == null ? '–' : i + 1}</div>
         <div class="name">${title}<div class="meta"><span>${esc(g.year)}</span>${tags}${u ? `<a class="pc" href="${esc(u)}" target="_blank" rel="noopener">PriceCharting ${ext}</a>` : ''}</div></div>
         <div class="price">${price}</div>
         ${r.p != null ? `<div class="bar"><i style="width:${Math.min(100, Math.max(4, Math.round(r.p / max * 100)))}%"></i></div>` : ''}
-        ${g.note ? `<div class="note">${esc(g.note)}</div>` : ''}
+        ${note ? `<div class="note">${esc(note)}</div>` : ''}
       </div>`;
       });
       h += '</div>';
@@ -86,7 +93,7 @@
     let html = '';
     [...DATA.series].sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
       if (!q) { html += card(s, s.games, false); return; }
-      const hit = s.name.toLowerCase().includes(q) ? s.games : s.games.filter(g => g.name.toLowerCase().includes(q));
+      const hit = s.name.toLowerCase().includes(q) ? s.games : s.games.filter(g => `${g.name} ${nameIn(g, 'ntsc')} ${nameIn(g, 'pal')}`.toLowerCase().includes(q));
       if (hit.length) html += card(s, hit, true);
     });
     $('out').innerHTML = html || '<div class="empty">No games match that name.</div>';
