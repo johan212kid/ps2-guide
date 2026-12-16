@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-15",
-  "source": {"page": "https://claude.ai/artifact/KhJ5cEkWfFUjBsjUToV8Q1", "version": "1797330912-ee79"},
+  "lastUpdated": "2026-12-17",
+  "source": {"page": "https://claude.ai/artifact/KhJ5cEkWfFUjBsjUToV8Q1", "version": "1797458527-8771"},
   "usdToSar": 3.75,
   "intro": "Tap a series to see every entry, ranked from most to least expensive. Approximate prices in SAR for complete copies (disc, case and manual) in average condition or better.",
-  "footer": ["Source for PAL complete prices: our own average of eBay UK sold listings from UK sellers (about the last 90 days), December 2026. Only complete UK PAL copies count: disc, case and manual, in average condition or better. Platinum, non-UK (French, German and other European), NTSC, sealed, disc-only, no-manual, damaged, bundle and Best Offer sales are left out. Each price is the mean of the latest 20 such sales at most; expensive games, special editions and box sets were checked listing by listing (photos and description). Item price without postage, converted at 1 GBP = 1.2957 USD and 1 USD = 3.75 SAR, rounded to the nearest 5 SAR. NTSC prices are PriceCharting figures and were not re-checked.", "\"Old price\" means no clean complete UK sale was found in the last 90 days, so the previous figure is kept.", "Gulf market prices can differ. Use this guide for the ranking and rough value of each entry."],
+  "footer": ["Source for PAL complete prices: our own average of eBay UK sold listings from UK sellers (about the last 90 days), December 2026. Only complete UK PAL copies count: disc, case and manual, in average condition or better. Platinum, non-UK (French, German and other European), NTSC, sealed, disc-only, no-manual, damaged, bundle and Best Offer sales are left out. Each price is the mean of the latest 20 such sales at most; expensive games, special editions and box sets were checked listing by listing (photos and description). Item price without postage, converted at 1 GBP = 1.2957 USD and 1 USD = 3.75 SAR, rounded to the nearest 5 SAR. NTSC prices are PriceCharting figures and were not re-checked.", "\"Old price\" means no clean complete UK sale was found in the last 90 days, so the previous figure is kept.", "\"Estimate from UK listings for sale\" means the price is not from sales: eBay now shows sold listings only to signed-in users. It is the lower quarter of current UK Buy It Now prices, scaled down to sold level (x0.86, or x0.77 above 25 GBP). Tested on 23 games already priced from sales, the typical gap was about 7%. These will be replaced with sold averages.", "Gulf market prices can differ. Use this guide for the ranking and rough value of each entry."],
   "series": [
     {"id": "dbz", "name": "Dragon Ball", "games": [
       {"name": "Dragon Ball Z: Budokai", "year": 2002, "ntscCib": 17.67, "palCib": 8.54, "special": false, "note": "", "pcTitle": {"ntsc": "Dragon Ball Z Budokai", "pal": "Dragon Ball Z Budokai"}, "stale": {"ntsc": false, "pal": false}},
@@ -462,6 +462,86 @@
       {"name": "The Sims 2: Castaway", "year": 2007, "ntscCib": 19.99, "palCib": 8.24, "special": false, "note": "Last Sims on PS2.", "pcTitle": {"ntsc": "The Sims 2: Castaway", "pal": "The Sims 2: Castaway"}, "stale": {"ntsc": false, "pal": false}},
       {"name": "The Sims Collection", "year": 2005, "ntscCib": null, "palCib": 33.42, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "The Sims Collection", "pal": "The Sims Collection"}, "stale": {"ntsc": false, "pal": true}},
       {"name": "The Sims 2 Triple Collection 2008", "year": 2008, "ntscCib": null, "palCib": 34.07, "special": true, "note": "PAL box set.", "pcTitle": {"ntsc": "The Sims 2 [Triple Collection 2008]", "pal": "The Sims 2 [Triple Collection 2008]"}, "stale": {"ntsc": false, "pal": true}}
+    ]},
+    {"id": "ben10", "name": "Ben 10", "games": [
+      {"name": "Ben 10: Protector of Earth", "year": 2007, "ntscCib": null, "palCib": 5.40, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ben 10: Alien Force", "year": 2008, "ntscCib": null, "palCib": 5.98, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ben 10 Alien Force: Vilgax Attacks", "year": 2009, "ntscCib": null, "palCib": 32.45, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Ben 10 Ultimate Alien: Cosmic Destruction", "year": 2010, "ntscCib": null, "palCib": 43.45, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "batman", "name": "Batman", "games": [
+      {"name": "Batman: Vengeance", "year": 2001, "ntscCib": null, "palCib": 11.37, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Batman: Rise of Sin Tzu", "year": 2003, "ntscCib": null, "palCib": 17.77, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Batman Begins", "year": 2005, "ntscCib": null, "palCib": 8.70, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "LEGO Batman", "year": 2008, "ntscCib": 9.78, "palCib": 3.93, "special": false, "note": "", "pcTitle": {"ntsc": "LEGO Batman The Videogame", "pal": "LEGO Batman The Video Game"}, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "tmnt", "name": "Teenage Mutant Ninja Turtles", "games": [
+      {"name": "Teenage Mutant Ninja Turtles", "year": 2003, "ntscCib": null, "palCib": 7.16, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Teenage Mutant Ninja Turtles 2: Battle Nexus", "year": 2004, "ntscCib": null, "palCib": 73.57, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Teenage Mutant Ninja Turtles 3: Mutant Nightmare", "year": 2005, "ntscCib": null, "palCib": 134.61, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Teenage Mutant Ninja Turtles: Mutant Melee", "year": 2005, "ntscCib": null, "palCib": 15.75, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "TMNT", "year": 2007, "ntscCib": null, "palCib": 8.98, "special": false, "note": "Movie game. Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Teenage Mutant Ninja Turtles: Smash-Up", "year": 2009, "ntscCib": null, "palCib": 39.90, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "tf", "name": "Transformers", "games": [
+      {"name": "Transformers", "year": 2004, "ntscCib": null, "palCib": 7.16, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Transformers: The Game", "year": 2007, "ntscCib": null, "palCib": 3.63, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Transformers: Revenge of the Fallen", "year": 2009, "ntscCib": null, "palCib": 4.93, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "xmen", "name": "X-Men", "games": [
+      {"name": "X-Men: Next Dimension", "year": 2002, "ntscCib": null, "palCib": 5.98, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "X2: Wolverine's Revenge", "year": 2003, "ntscCib": null, "palCib": 4.81, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "X-Men Legends", "year": 2004, "ntscCib": null, "palCib": 13.94, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "X-Men Legends II: Rise of Apocalypse", "year": 2005, "ntscCib": null, "palCib": 15.02, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "X-Men: The Official Game", "year": 2006, "ntscCib": null, "palCib": 5.51, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "X-Men Origins: Wolverine", "year": 2009, "ntscCib": null, "palCib": 30.78, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "yugioh", "name": "Yu-Gi-Oh!", "games": [
+      {"name": "Yu-Gi-Oh! The Duelists of the Roses", "year": 2002, "ntscCib": null, "palCib": 18.53, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Yu-Gi-Oh! Capsule Monster Coliseum", "year": 2004, "ntscCib": null, "palCib": 26.36, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Yu-Gi-Oh! GX Tag Force Evolution", "year": 2008, "ntscCib": null, "palCib": 46.47, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "digimon", "name": "Digimon", "games": [
+      {"name": "Digimon Rumble Arena 2", "year": 2004, "ntscCib": null, "palCib": 55.47, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Digimon World 4", "year": 2005, "ntscCib": null, "palCib": 35.37, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Digimon World Data Squad", "year": 2007, "ntscCib": null, "palCib": null, "special": false, "note": "Never released in PAL regions.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "seiya", "name": "Saint Seiya", "games": [
+      {"name": "Saint Seiya: The Sanctuary", "year": 2005, "ntscCib": null, "palCib": 37.56, "special": false, "note": "PAL only. Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Saint Seiya: The Hades", "year": 2006, "ntscCib": null, "palCib": 26.10, "special": false, "note": "PAL only. Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "sf", "name": "Street Fighter", "games": [
+      {"name": "Street Fighter EX3", "year": 2000, "ntscCib": null, "palCib": 20.95, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Street Fighter Anniversary Collection", "year": 2004, "ntscCib": null, "palCib": 16.58, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}, "names": {"ntsc": "Street Fighter Anniversary Collection", "pal": "Hyper Street Fighter II: The Anniversary Edition"}},
+      {"name": "Street Fighter Alpha Anthology", "year": 2006, "ntscCib": null, "palCib": 23.65, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "shrek", "name": "Shrek", "games": [
+      {"name": "Shrek 2", "year": 2004, "ntscCib": null, "palCib": 4.81, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shrek SuperSlam", "year": 2005, "ntscCib": null, "palCib": 4.39, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shrek Smash n' Crash Racing", "year": 2006, "ntscCib": null, "palCib": 7.67, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shrek the Third", "year": 2007, "ntscCib": null, "palCib": 4.36, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "cars", "name": "Cars", "games": [
+      {"name": "Cars", "year": 2006, "ntscCib": null, "palCib": 5.69, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Cars: Mater-National Championship", "year": 2007, "ntscCib": null, "palCib": 8.35, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Cars Race-O-Rama", "year": 2009, "ntscCib": null, "palCib": 26.36, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "shadowhearts", "name": "Shadow Hearts", "games": [
+      {"name": "Shadow Hearts", "year": 2001, "ntscCib": null, "palCib": 74.82, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shadow Hearts: Covenant", "year": 2004, "ntscCib": null, "palCib": 123.80, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shadow Hearts: From the New World", "year": 2005, "ntscCib": null, "palCib": 34.57, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "ico", "name": "Ico & Shadow of the Colossus", "games": [
+      {"name": "Ico", "year": 2001, "ntscCib": null, "palCib": 30.90, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Shadow of the Colossus", "year": 2005, "ntscCib": null, "palCib": 39.54, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "manhunt", "name": "Manhunt", "games": [
+      {"name": "Manhunt", "year": 2003, "ntscCib": null, "palCib": 31.26, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Manhunt 2", "year": 2007, "ntscCib": null, "palCib": 197.50, "special": false, "note": "Estimate from few UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
+    ]},
+    {"id": "twisted", "name": "Twisted Metal", "games": [
+      {"name": "Twisted Metal: Black", "year": 2001, "ntscCib": null, "palCib": 13.95, "special": false, "note": "Estimate from UK listings for sale.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}},
+      {"name": "Twisted Metal: Head-On: Extra Twisted Edition", "year": 2008, "ntscCib": null, "palCib": null, "special": false, "note": "No UK listings found.", "pcTitle": null, "stale": {"ntsc": false, "pal": false}}
     ]}
   ]
 }
